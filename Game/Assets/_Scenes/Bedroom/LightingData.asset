@@ -1,0 +1,1895 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1120 &112000000
+LightingDataAsset:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LightingData
+  m_Scene: {fileID: 102900000, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 3}
+  m_Lightmaps: []
+  m_LightmapsCacheFiles: []
+  m_LightProbes: {fileID: 25800000, guid: 9d98cd190ad1c5a4f9743e26ac943128, type: 2}
+  m_LightmapsMode: 1
+  m_BakedAmbientProbeInLinear:
+    sh[ 0]: 0.09793976
+    sh[ 1]: 0.010434948
+    sh[ 2]: -0.00789842
+    sh[ 3]: 1.2113137E-06
+    sh[ 4]: 5.8670855E-07
+    sh[ 5]: -0.0012273598
+    sh[ 6]: 0.010184562
+    sh[ 7]: -7.761458E-06
+    sh[ 8]: 0.014950889
+    sh[ 9]: 0.10318792
+    sh[10]: 0.036580898
+    sh[11]: -0.01383644
+    sh[12]: 2.5292102E-06
+    sh[13]: 1.2176888E-06
+    sh[14]: -0.0025886241
+    sh[15]: 0.011860256
+    sh[16]: -9.029665E-06
+    sh[17]: 0.016544864
+    sh[18]: 0.09324695
+    sh[19]: 0.059614908
+    sh[20]: -0.019455854
+    sh[21]: 4.589234E-06
+    sh[22]: 2.2781824E-06
+    sh[23]: -0.0053949077
+    sh[24]: 0.010142947
+    sh[25]: -6.625314E-06
+    sh[26]: 0.011476133
+  m_LightmappedRendererData:
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: bdf2f07112a2121458420da25ee3c76b, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 65534
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1, y: 1, z: 0, w: 0}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  m_LightmappedRendererDataIDs:
+  - targetObject: 1530
+    targetPrefab: 0
+  - targetObject: 1535
+    targetPrefab: 0
+  - targetObject: 1541
+    targetPrefab: 0
+  - targetObject: 1545
+    targetPrefab: 0
+  - targetObject: 1559
+    targetPrefab: 0
+  - targetObject: 1571
+    targetPrefab: 0
+  - targetObject: 1581
+    targetPrefab: 0
+  - targetObject: 1585
+    targetPrefab: 0
+  - targetObject: 1590
+    targetPrefab: 0
+  - targetObject: 1763
+    targetPrefab: 0
+  - targetObject: 1768
+    targetPrefab: 0
+  m_EnlightenSceneMapping:
+    m_Renderers:
+    - renderer: {fileID: 1883, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.20833334, z: 0.14285715, w: 0.75}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: ce2806a226d8ee72fc2cf8c388cd8850
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1872, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.8214286, w: 0}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: e3d0ddab3057705a0fb61811f701f809
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1879, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.8928572, w: 0}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 11d0a1bb5475afcc8c569b6e2118f57b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1870, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.8571429, w: 0.33333334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: e81e05af56fa419614f542b998b0d7e4
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1863, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.33333334, z: 0, w: 0.6666667}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: a8da1cf759b93ecc107afdecce398fcc
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1884, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.20833334, z: 0.71428573, w: 0.125}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: e74c23366285b35c5a4e15f4e6d24777
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1878, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.35714287, w: 0.4166667}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 36ed62ab88cbab0264ea06f469dcae97
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1881, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.33333334, z: 0, w: 0.33333334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: b5d39a8a963aec825fed7a9aa275d151
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1808, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.33333334, z: 0.5714286, w: 0}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 803cb8caa6a3bffdaff23f2e8dfa5e42
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1882, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.20833334, z: 0.42857146, w: 0.33333334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5fbe170fabef0c000aaceec1fcff15cf
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1873, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.8571429, w: 0.4166667}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: c90b0935b07a806d6f5ac08343b75da0
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1871, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.35714287, w: 0.5}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9c3d6ca3ba01ae8036b3347d0ac0bada
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1874, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.2857143, y: 0.33333334, z: 0, w: 0}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: fb1cff87bbd85164ce0057d230b3e719
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1856, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.35714287, w: 0.5833334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 82ead1d6c26c4d7cbc4591dca0939b5b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1864, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.33333334, z: 0.21428573, w: 0.33333334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2493e0c9ccf53b31efa175a90d42f75c
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1859, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.2857143, y: 0.33333334, z: 0.2857143, w: 0}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 291ed2b2d42b996458933ddda78f0d60
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1877, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.42857146, w: 0.5416667}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: f5c53c69db95f710671503730fef6ad7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1880, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.071428575, y: 0.083333336, z: 0.5, w: 0.5416667}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 96efa1d3eebde80c48dc722d845be400
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1885, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.21428573, y: 0.16666667, z: 0.6428572, w: 0.33333334}
+      systemId: 0
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9eca68dff1a4a2b186e306f39f65c8ad
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1895, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.73333335, w: 0.4516129}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: bf3088e20c4c9254791cdcd355f4b3e5
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1894, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.8000001, w: 0.4516129}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 6b02c8890fd10e3f8c2c6a45d92a4f88
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1886, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.36666667, y: 0.3548387, z: 0, w: 0.6451613}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: e41bf81b25f369bcd86c82e96901734b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1892, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.86666673, w: 0.38709676}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 186c233c35b1ab7eff938edc4133b520
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1888, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.9333334, w: 0.12903225}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9197a4d13ce67080ede2de94a01cea82
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1889, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.9333334, w: 0.2580645}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5fb06cb0459edcaa9170c2e324629237
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1887, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.9333334, w: 0.38709676}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: de4820026829bcdebf9fe34bb7824ebf
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1896, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.12903225, z: 0.36666667, w: 0.6451613}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2a50c63a78d3e78688b114185f281376
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1862, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.20000002, y: 0.12903225, z: 0.53333336, w: 0.4516129}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: 6172d3e293a9834e064d7ee7bd7dc816
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1832, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.40000004, y: 0.4516129, z: 0.6, w: 0}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: fe988925d270389760b201b0558088d2
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1804, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.6, y: 0.6451613, z: 0, w: 0}
+      systemId: 1
+      instanceHash:
+        serializedVersion: 2
+        Hash: da3eaecbe94d7a78941523b1e96d29ec
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1799, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.75, w: 0.1875}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 6ceecd750f59267f606e75f3cc0d54bf
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1798, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.875, w: 0.1875}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: c6b3f60f118b56d471e842d7113498e7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1876, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5416667, y: 0.4375, z: 0, w: 0.5625}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2525b170279896d214507d4c5471af4c
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1792, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.75, w: 0.3125}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: d147d65835b8f138a2240d8832c528b8
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1836, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.1875, z: 0.75, w: 0}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: eac566b3386c269a73669698af53b1f5
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1891, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.083333336, y: 0.125, z: 0.875, w: 0.5}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: e66b93064619f1e71254853a6bf8ddcb
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1890, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.083333336, y: 0.125, z: 0.875, w: 0.625}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: b06ba2ce55a92bc4415b17b54ac04f0d
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1802, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.875, w: 0.3125}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0f767e6157efc8d0435e153fe76b40c8
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1893, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.083333336, y: 0.125, z: 0.5833334, w: 0.8125}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: fdd5d3a96e51dd85630dd7dad8393cd7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1840, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.75, y: 0.5625, z: 0, w: 0}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0ce68175794537408b18391c86eea6eb
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1797, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.5416667, w: 0.5}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 1cb213df866d73351a567366f6fbd202
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1794, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.6666667, w: 0.5}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: fefeff629d1785569a25fb49fd7c42af
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1801, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.7916667, w: 0.4375}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: a7b10a3cad6ff7ef381615222dca9144
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1803, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.5416667, w: 0.625}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 44f2a2c1c3e0f9f3a5d9b8b0b11b5ca7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1800, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.5, w: 0.75}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 4df72b1fcdbe71e92ae1b3f9c7d7a5a8
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1795, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.75, w: 0.5625}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: ecd28c1ed6c74c4c4ebdf91b1c63f454
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1793, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.625, w: 0.6875}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: fe29f742f3d1e998a2c4e86d2975de0d
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1796, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.125, y: 0.125, z: 0.75, w: 0.6875}
+      systemId: 2
+      instanceHash:
+        serializedVersion: 2
+        Hash: 50ce50dcf6e22db9bd12b528eb7dce29
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1524, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 1, y: 1, z: 0, w: 0}
+      systemId: 3
+      instanceHash:
+        serializedVersion: 2
+        Hash: 17cd60d9ed9c74242cb152728b67ba17
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1857, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.06896552, z: 0.923077, w: 0.27586207}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0697164c0226f24eca38dbe376f67134
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1668, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.26923078, y: 0.31034482, z: 0.6538462, w: 0}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 262d881702e4c38a4e374e42c8a9dc99
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1866, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15384616, y: 0.10344827, z: 0.23076925, w: 0.8965517}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: c7a37dff05628cb972f11224adc57bf0
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1649, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15384616, y: 0.13793103, z: 0.23076925, w: 0.7586207}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 51ca49e006d6e03a590b5fecd2af8e7a
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1868, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15384616, y: 0.13793103, z: 0.5, w: 0.6551724}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: f7fa83a30cbd00d326f1e7713bad517e
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1827, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.06896552, z: 0.923077, w: 0.3448276}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9afd9b320f28acc751a498de7a46afae
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1789, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.3846154, y: 0.3448276, z: 0, w: 0}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: e674cdac1989a976647ca4d14475bc37
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1538, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1923077, y: 0.1724138, z: 0.53846157, w: 0.3448276}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0bd1e99c1d2c6fd4966f128372a1cc1e
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1828, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.06896552, z: 0.923077, w: 0.4137931}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0dc79c4f207b7421d421d8090a404d56
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1646, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.13793103, z: 0.84615386, w: 0.51724136}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: ce1c793821efc002f65d123aee943056
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1542, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.23076925, y: 0.27586207, z: 0.30769232, w: 0.3448276}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 4324eddc31d765d33cb8935e7722c39a
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1583, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1923077, y: 0.1724138, z: 0.7307693, w: 0.20689654}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 98c367923a20d531ab187643bd276ff3
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1629, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.30769232, y: 0.2413793, z: 0, w: 0.6551724}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: c780bf583f04511682cb34e12a1bd893
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1630, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.11538462, y: 0.20689654, z: 0.7307693, w: 0.51724136}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 38888fad456f477c450ddd83ec8ac70b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1653, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.30769232, y: 0.31034482, z: 0, w: 0.3448276}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: a503a4b24a6f51c87b0c3a0d84704631
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1791, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.30769232, y: 0.3448276, z: 0.3846154, w: 0}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: fc19f3ad5ecbcb063da1f8b0534d22a3
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1528, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1923077, y: 0.13793103, z: 0.7307693, w: 0.37931034}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 4b5f9bd662ca0cc2d470203e98b975d4
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1601, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.23076925, y: 0.06896552, z: 0.5769231, w: 0.7241379}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: ae042cfd654d73eb7a32d6d7494fae21
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1610, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.13793103, z: 0.923077, w: 0}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: eae94ba36dff131e59a27294378e0870
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1660, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15384616, y: 0.13793103, z: 0.07692308, w: 0.86206895}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 7ebd76fa9b6ced7c36ba97af27caee9e
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1807, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.13793103, z: 0.923077, w: 0.13793103}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: ed7f0ea5a8a2c989e9fc31d329d8949e
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1573, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1923077, y: 0.13793103, z: 0.30769232, w: 0.62068963}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 74799ccfc0b3be7cf67b39a7bf08a567
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1855, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.07692308, y: 0.06896552, z: 0.923077, w: 0.4827586}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 04c50556e03b255637a2383b84ed3b6e
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1598, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.23076925, y: 0.06896552, z: 0.3846154, w: 0.79310346}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 1b8f63a7e45e2b943446fce268a28611
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1568, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1923077, y: 0.13793103, z: 0.53846157, w: 0.51724136}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: 3da0c374ee55093c8a05f4f4fd5d147b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1599, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.23076925, y: 0.06896552, z: 0.61538464, w: 0.79310346}
+      systemId: 4
+      instanceHash:
+        serializedVersion: 2
+        Hash: b1c7c028ee64e5960058d27ea38ca82d
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1897, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.6666667, y: 0.84615386, z: 0, w: 0}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: bfaa1a430223182738e346f07756e7e3
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1811, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.23076925, z: 0.6666667, w: 0.3846154}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 1d8a12930be13fd6f836b9541fa64d61
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1867, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.13333334, y: 0.15384616, z: 0.6666667, w: 0.61538464}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 7813dc1f2788cda80fcbcc2137e65842
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1837, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.15384616, z: 0.4666667, w: 0.7692308}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2c948fe92cf4254ab789ceb2305f894b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1865, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.07692308, z: 0.90000004, w: 0.26923078}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 944e5c1c8438b3f7fa24db3e8aecf580
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1858, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.07692308, z: 0.73333335, w: 0.6923077}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: ce035e9f9d8f420432ac4f28cfa236a6
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1816, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.23076925, z: 0.8333334, w: 0.34615386}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: ce05bb0ca7f13d5106a5b7767cdae3d8
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1819, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.23076925, z: 0.13333334, w: 0.7692308}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5fb71f7fb93ea6f5173c6c13fc3538e1
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1786, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.33333334, y: 0.3846154, z: 0.6666667, w: 0}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 569e3411c09c7e10126b92269609bd06
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1825, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.23076925, z: 0.3, w: 0.7692308}
+      systemId: 5
+      instanceHash:
+        serializedVersion: 2
+        Hash: 616e5b9fecc5cd090555a914b3600380
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1839, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.9666667, y: 1, z: 0, w: 0}
+      systemId: 6
+      instanceHash:
+        serializedVersion: 2
+        Hash: 886e9c65775b02b1ee5cd227e89bcad2
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1826, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0, w: 0}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: ac7feb63133a05b9dfaab316a3fa06b0
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1814, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.25, w: 0}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 20e0327625b644fc15aadda9e5d4307f
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1815, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.5, w: 0}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: a5c1f3f72ad810ade1e3f3e90ea84a70
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1817, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.75, w: 0}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 8f435f4933156509c96128fcc7a86062
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1812, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0, w: 0.25}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 4cf070eb38dbf22f66e20f3b85f0dffb
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1822, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.25, w: 0.25}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9d5074d34b631725eb1dde4f4c5fc768
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1809, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.5, w: 0.25}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 26e0286b4ec144cc7bf790b4b02cefa1
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1823, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.75, w: 0.25}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5510c62c5346f84be260be0b6aa47bb2
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1818, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0, w: 0.5}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 02f16a2e5698ed3a39a3513ae592957d
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1820, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.25, w: 0.5}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 8b155e0b673fae4393fcc5dfb249cda7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1821, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.5, w: 0.5}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 9454fa3f6be628881ae76bac09419c4a
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1824, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.75, w: 0.5}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: c18ef08a6bf87f2d321b88615333bef6
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1810, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0, w: 0.75}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: e30e948bf0b2d8cdc9556e36cf1f1f07
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1813, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.25, z: 0.25, w: 0.75}
+      systemId: 7
+      instanceHash:
+        serializedVersion: 2
+        Hash: 84c4cb37f673cf9eb50119e4f78f2be9
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1838, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 1, y: 1, z: 0, w: 0}
+      systemId: 8
+      instanceHash:
+        serializedVersion: 2
+        Hash: 0e4284ca0fd6f8cddb2f087bd053d58c
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1830, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.16666667, z: 0.5, w: 0.6666667}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5af7b0552c55f4b75781b1cd312e2f90
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1790, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5, y: 0.33333334, z: 0, w: 0}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: a5a73efb3d686df1b098ef703e04db2c
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1785, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5, y: 0.33333334, z: 0.5, w: 0}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 72f3c59f3f43821960fc0c7be168b7f7
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1875, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15, y: 0.06666667, z: 0.85, w: 0.23333335}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2022951659c3be0581a09a22d3a9b1a1
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1834, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.15, y: 0.06666667, z: 0.65000004, w: 0.73333335}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 01a038e09e03ea0ed9b66e717a6dfec2
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1860, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.1, y: 0.06666667, z: 0.85, w: 0.5666667}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 48514367a201ea488eaa973123f08a5a
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1784, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5, y: 0.33333334, z: 0, w: 0.33333334}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: d86b08bbaa8e14c89f73511fa6ff9dec
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1783, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5, y: 0.33333334, z: 0, w: 0.6666667}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 32c02d8eb29e805873d722cb32c1c479
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1788, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.5, y: 0.33333334, z: 0.5, w: 0.33333334}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: 984fd02fcd7b1f028bacf2cb23d7f87a
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1831, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.25, y: 0.16666667, z: 0.45000002, w: 0.8333334}
+      systemId: 9
+      instanceHash:
+        serializedVersion: 2
+        Hash: b9b9ee01e19c3b02807f9f0cc5f976b6
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1632, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.20000002, y: 0.31034482, z: 0.6666667, w: 0.3448276}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 960a3f0d062decf6a6f47763a6d18cc9
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1829, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.1724138, z: 0.33333334, w: 0.6896552}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 43b7f2c214fc60da0a43ef58c1e7c783
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1597, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.06666667, y: 0.06896552, z: 0.90000004, w: 0.2413793}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 8a3c7cc81527c812d40cf90bc30b85e9
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1900, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.6666667, y: 0.7586207, z: 0, w: 0}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 3ba46f51301be1b3c738afe46bb4c710
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1539, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.16666667, y: 0.13793103, z: 0.16666667, w: 0.6896552}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 5f3d65fc3ba4e4131fde06fda4fe2fd6
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1600, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.13333334, y: 0.06896552, z: 0.5, w: 0.6896552}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: f9d0960a750a4791d1a1e7c59cf49467
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1787, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.33333334, y: 0.3448276, z: 0.6666667, w: 0}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: 2d8075c37bad524bc569d20bec680ae9
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1651, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 0.20000002, y: 0.2413793, z: 0, w: 0.7586207}
+      systemId: 10
+      instanceHash:
+        serializedVersion: 2
+        Hash: d30e396eff9b904405afc2e06c3fdd3b
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    - renderer: {fileID: 1869, guid: 30fe4dd2555b3ab4795ef6635421d06a, type: 2}
+      dynamicLightmapSTInSystem: {x: 1, y: 1, z: 0, w: 0}
+      systemId: 11
+      instanceHash:
+        serializedVersion: 2
+        Hash: c4a8140c235ff1f789e71e7bd0a40712
+      geometryHash:
+        serializedVersion: 2
+        Hash: 00000000000000000000000000000000
+    m_Systems:
+    - rendererIndex: 0
+      rendererSize: 19
+      atlasIndex: 0
+      atlasOffsetX: 112
+      atlasOffsetY: 68
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 4db34220b6a4c98fe10a477d92fe5db3
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: db0030f55025b04f63beb168393b04db
+    - rendererIndex: 19
+      rendererSize: 11
+      atlasIndex: 0
+      atlasOffsetX: 92
+      atlasOffsetY: 0
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: b5ff5691a659f80851580a98d079cd8a
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: 9034ea4cfab00cb66ee8536b132a1e92
+    - rendererIndex: 30
+      rendererSize: 18
+      atlasIndex: 0
+      atlasOffsetX: 0
+      atlasOffsetY: 192
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: fc066f4f9940de64e25a15bf4948f92b
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: d346179469d030c4a05938d91556e2c2
+    - rendererIndex: 48
+      rendererSize: 1
+      atlasIndex: 0
+      atlasOffsetX: 60
+      atlasOffsetY: 174
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: a898aeb2f9336c85f01f92f0bba7d674
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: b36d10f11ad7e39ed8cc7d6f87d32da3
+    - rendererIndex: 49
+      rendererSize: 26
+      atlasIndex: 0
+      atlasOffsetX: 60
+      atlasOffsetY: 68
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 603782071cfc4b853d85d91611019fb6
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: b9d6bcaa53afa0961ca5f88aa5150ec7
+    - rendererIndex: 75
+      rendererSize: 10
+      atlasIndex: 0
+      atlasOffsetX: 0
+      atlasOffsetY: 140
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: b68b41788740a93df6bedf302719246c
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: c42922318d2ea3cda676b94b96120c47
+    - rendererIndex: 85
+      rendererSize: 1
+      atlasIndex: 0
+      atlasOffsetX: 0
+      atlasOffsetY: 68
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 096fe26e96b6424ad168df5d0823ecde
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: e22bfaf5ff158a09f48f6c0763e54423
+    - rendererIndex: 86
+      rendererSize: 14
+      atlasIndex: 0
+      atlasOffsetX: 60
+      atlasOffsetY: 126
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 0657194807ac8f34cb3184fd2b50e8a0
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: 183bd01ecaed7ebfb49f9c2ff61684ab
+    - rendererIndex: 100
+      rendererSize: 1
+      atlasIndex: 0
+      atlasOffsetX: 0
+      atlasOffsetY: 0
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 208064ed9bdc0b651398fb6c03219d8e
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: 95bd06e73fb95181c8c292456bc43207
+    - rendererIndex: 101
+      rendererSize: 10
+      atlasIndex: 0
+      atlasOffsetX: 212
+      atlasOffsetY: 0
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 20b3a9df39a17f94306a6ad14650894a
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: a05b8a2a05938e84916772ed4050b726
+    - rendererIndex: 111
+      rendererSize: 8
+      atlasIndex: 0
+      atlasOffsetX: 152
+      atlasOffsetY: 0
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: efe2541fad721f29c63735a53dd6077e
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: 97ad30996384654687060ff58396b5de
+    - rendererIndex: 119
+      rendererSize: 1
+      atlasIndex: 0
+      atlasOffsetX: 48
+      atlasOffsetY: 192
+      inputSystemHash:
+        serializedVersion: 2
+        Hash: 36097edf74a5ff545c62b5062a0e4eeb
+      radiositySystemHash:
+        serializedVersion: 2
+        Hash: 32fa5f87cbb3f39d983c909363ecb4af
+    m_Probesets:
+    - serializedVersion: 2
+      Hash: 8b384b36ab5b2fe27501303c80410d5a
+    - serializedVersion: 2
+      Hash: a49fe4aac1ab3308032261f6ec8e14cd
+    m_SystemAtlases:
+    - atlasSize: 256
+      atlasHash:
+        serializedVersion: 2
+        Hash: 2dbf34796c0f3e8ebb2dfb51edddcc93
+      firstSystemId: 0
+    m_TerrainChunks: []
+  m_EnlightenSceneMappingRendererIDs:
+  - targetObject: 1883
+    targetPrefab: 0
+  - targetObject: 1872
+    targetPrefab: 0
+  - targetObject: 1879
+    targetPrefab: 0
+  - targetObject: 1870
+    targetPrefab: 0
+  - targetObject: 1863
+    targetPrefab: 0
+  - targetObject: 1884
+    targetPrefab: 0
+  - targetObject: 1878
+    targetPrefab: 0
+  - targetObject: 1881
+    targetPrefab: 0
+  - targetObject: 1808
+    targetPrefab: 0
+  - targetObject: 1882
+    targetPrefab: 0
+  - targetObject: 1873
+    targetPrefab: 0
+  - targetObject: 1871
+    targetPrefab: 0
+  - targetObject: 1874
+    targetPrefab: 0
+  - targetObject: 1856
+    targetPrefab: 0
+  - targetObject: 1864
+    targetPrefab: 0
+  - targetObject: 1859
+    targetPrefab: 0
+  - targetObject: 1877
+    targetPrefab: 0
+  - targetObject: 1880
+    targetPrefab: 0
+  - targetObject: 1885
+    targetPrefab: 0
+  - targetObject: 1895
+    targetPrefab: 0
+  - targetObject: 1894
+    targetPrefab: 0
+  - targetObject: 1886
+    targetPrefab: 0
+  - targetObject: 1892
+    targetPrefab: 0
+  - targetObject: 1888
+    targetPrefab: 0
+  - targetObject: 1889
+    targetPrefab: 0
+  - targetObject: 1887
+    targetPrefab: 0
+  - targetObject: 1896
+    targetPrefab: 0
+  - targetObject: 1862
+    targetPrefab: 0
+  - targetObject: 1832
+    targetPrefab: 0
+  - targetObject: 1804
+    targetPrefab: 0
+  - targetObject: 1799
+    targetPrefab: 0
+  - targetObject: 1798
+    targetPrefab: 0
+  - targetObject: 1876
+    targetPrefab: 0
+  - targetObject: 1792
+    targetPrefab: 0
+  - targetObject: 1836
+    targetPrefab: 0
+  - targetObject: 1891
+    targetPrefab: 0
+  - targetObject: 1890
+    targetPrefab: 0
+  - targetObject: 1802
+    targetPrefab: 0
+  - targetObject: 1893
+    targetPrefab: 0
+  - targetObject: 1840
+    targetPrefab: 0
+  - targetObject: 1797
+    targetPrefab: 0
+  - targetObject: 1794
+    targetPrefab: 0
+  - targetObject: 1801
+    targetPrefab: 0
+  - targetObject: 1803
+    targetPrefab: 0
+  - targetObject: 1800
+    targetPrefab: 0
+  - targetObject: 1795
+    targetPrefab: 0
+  - targetObject: 1793
+    targetPrefab: 0
+  - targetObject: 1796
+    targetPrefab: 0
+  - targetObject: 1524
+    targetPrefab: 0
+  - targetObject: 1857
+    targetPrefab: 0
+  - targetObject: 1668
+    targetPrefab: 0
+  - targetObject: 1866
+    targetPrefab: 0
+  - targetObject: 1649
+    targetPrefab: 0
+  - targetObject: 1868
+    targetPrefab: 0
+  - targetObject: 1827
+    targetPrefab: 0
+  - targetObject: 1789
+    targetPrefab: 0
+  - targetObject: 1538
+    targetPrefab: 0
+  - targetObject: 1828
+    targetPrefab: 0
+  - targetObject: 1646
+    targetPrefab: 0
+  - targetObject: 1542
+    targetPrefab: 0
+  - targetObject: 1583
+    targetPrefab: 0
+  - targetObject: 1629
+    targetPrefab: 0
+  - targetObject: 1630
+    targetPrefab: 0
+  - targetObject: 1653
+    targetPrefab: 0
+  - targetObject: 1791
+    targetPrefab: 0
+  - targetObject: 1528
+    targetPrefab: 0
+  - targetObject: 1601
+    targetPrefab: 0
+  - targetObject: 1610
+    targetPrefab: 0
+  - targetObject: 1660
+    targetPrefab: 0
+  - targetObject: 1807
+    targetPrefab: 0
+  - targetObject: 1573
+    targetPrefab: 0
+  - targetObject: 1855
+    targetPrefab: 0
+  - targetObject: 1598
+    targetPrefab: 0
+  - targetObject: 1568
+    targetPrefab: 0
+  - targetObject: 1599
+    targetPrefab: 0
+  - targetObject: 1897
+    targetPrefab: 0
+  - targetObject: 1811
+    targetPrefab: 0
+  - targetObject: 1867
+    targetPrefab: 0
+  - targetObject: 1837
+    targetPrefab: 0
+  - targetObject: 1865
+    targetPrefab: 0
+  - targetObject: 1858
+    targetPrefab: 0
+  - targetObject: 1816
+    targetPrefab: 0
+  - targetObject: 1819
+    targetPrefab: 0
+  - targetObject: 1786
+    targetPrefab: 0
+  - targetObject: 1825
+    targetPrefab: 0
+  - targetObject: 1839
+    targetPrefab: 0
+  - targetObject: 1826
+    targetPrefab: 0
+  - targetObject: 1814
+    targetPrefab: 0
+  - targetObject: 1815
+    targetPrefab: 0
+  - targetObject: 1817
+    targetPrefab: 0
+  - targetObject: 1812
+    targetPrefab: 0
+  - targetObject: 1822
+    targetPrefab: 0
+  - targetObject: 1809
+    targetPrefab: 0
+  - targetObject: 1823
+    targetPrefab: 0
+  - targetObject: 1818
+    targetPrefab: 0
+  - targetObject: 1820
+    targetPrefab: 0
+  - targetObject: 1821
+    targetPrefab: 0
+  - targetObject: 1824
+    targetPrefab: 0
+  - targetObject: 1810
+    targetPrefab: 0
+  - targetObject: 1813
+    targetPrefab: 0
+  - targetObject: 1838
+    targetPrefab: 0
+  - targetObject: 1830
+    targetPrefab: 0
+  - targetObject: 1790
+    targetPrefab: 0
+  - targetObject: 1785
+    targetPrefab: 0
+  - targetObject: 1875
+    targetPrefab: 0
+  - targetObject: 1834
+    targetPrefab: 0
+  - targetObject: 1860
+    targetPrefab: 0
+  - targetObject: 1784
+    targetPrefab: 0
+  - targetObject: 1783
+    targetPrefab: 0
+  - targetObject: 1788
+    targetPrefab: 0
+  - targetObject: 1831
+    targetPrefab: 0
+  - targetObject: 1632
+    targetPrefab: 0
+  - targetObject: 1829
+    targetPrefab: 0
+  - targetObject: 1597
+    targetPrefab: 0
+  - targetObject: 1900
+    targetPrefab: 0
+  - targetObject: 1539
+    targetPrefab: 0
+  - targetObject: 1600
+    targetPrefab: 0
+  - targetObject: 1787
+    targetPrefab: 0
+  - targetObject: 1651
+    targetPrefab: 0
+  - targetObject: 1869
+    targetPrefab: 0
+  m_Lights:
+  - targetObject: 2673
+    targetPrefab: 0
+  - targetObject: 2674
+    targetPrefab: 0
+  - targetObject: 2675
+    targetPrefab: 0
+  - targetObject: 2676
+    targetPrefab: 0
+  - targetObject: 2677
+    targetPrefab: 0
+  - targetObject: 2678
+    targetPrefab: 0
+  - targetObject: 2679
+    targetPrefab: 0
+  - targetObject: 2680
+    targetPrefab: 0
+  - targetObject: 2681
+    targetPrefab: 0
+  - targetObject: 2682
+    targetPrefab: 0
+  - targetObject: 2683
+    targetPrefab: 0
+  - targetObject: 2684
+    targetPrefab: 0
+  - targetObject: 2685
+    targetPrefab: 0
+  - targetObject: 2686
+    targetPrefab: 0
+  - targetObject: 2687
+    targetPrefab: 0
+  - targetObject: 2688
+    targetPrefab: 0
+  - targetObject: 2689
+    targetPrefab: 0
+  - targetObject: 2690
+    targetPrefab: 0
+  - targetObject: 2691
+    targetPrefab: 0
+  - targetObject: 2692
+    targetPrefab: 0
+  - targetObject: 2693
+    targetPrefab: 0
+  - targetObject: 2694
+    targetPrefab: 0
+  - targetObject: 2695
+    targetPrefab: 0
+  - targetObject: 2696
+    targetPrefab: 0
+  - targetObject: 2697
+    targetPrefab: 0
+  - targetObject: 2698
+    targetPrefab: 0
+  - targetObject: 2699
+    targetPrefab: 0
+  m_LightBakingOutputs:
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  m_BakedReflectionProbeCubemapCacheFiles: []
+  m_BakedReflectionProbeCubemaps: []
+  m_BakedReflectionProbes: []
+  m_EnlightenData: 556e69747946530000000006352e782e7800323031382e342e333666310000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_EnlightenDataVersion: 112

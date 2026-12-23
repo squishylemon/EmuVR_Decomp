@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+# Unity generated (project lives in Game/)
+/Game/[Ll]ibrary/
+/Game/[Tt]emp/
+/Game/[Ll]ogs/
+/Game/[Oo]bj/
+/Game/[Bb]uild/
+/Game/[Bb]uilds/
+/Game/UserSettings/
+/Game/*.csproj
+/Game/*.sln
