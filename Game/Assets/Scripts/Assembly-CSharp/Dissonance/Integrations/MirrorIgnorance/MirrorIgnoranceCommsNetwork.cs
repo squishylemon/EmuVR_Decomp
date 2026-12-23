@@ -103,7 +103,7 @@ namespace Dissonance.Integrations.MirrorIgnorance
 			}
 			if (base.Client != null)
 			{
-				_loopbackQueue.Add(packet.CopyTo(_loopbackBuffers.Get()));
+				_loopbackQueue.Add(ArraySegmentExtensions.CopyTo(packet, _loopbackBuffers.Get()));
 			}
 			return true;
 		}

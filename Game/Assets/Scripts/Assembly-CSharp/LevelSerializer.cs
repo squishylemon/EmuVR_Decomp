@@ -928,7 +928,7 @@ public class LevelSerializer : NetworkBehaviour
 					}
 					else if (i > 20)
 					{
-						item4.velocity = Vector3.zero;
+						item4.linearVelocity = Vector3.zero;
 					}
 				}
 			}

@@ -67,7 +67,7 @@ namespace Obi
 			}
 			else
 			{
-				cutawayTexture.Resize(sampleCount, sampleCount);
+				cutawayTexture.Reinitialize(sampleCount, sampleCount);
 			}
 		}
 

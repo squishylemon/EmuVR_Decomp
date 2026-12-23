@@ -588,7 +588,7 @@ public class NetworkPlayer : NetworkBehaviour
 				if (i == 0)
 				{
 					Vector3 vector = grabData[i].clientPosition - grabData[i].carriedRigidbody.worldCenterOfMass;
-					grabData[i].carriedRigidbody.velocity = vector / Time.fixedDeltaTime * 0.2f;
+					grabData[i].carriedRigidbody.linearVelocity = vector / Time.fixedDeltaTime * 0.2f;
 					if (grabData[i].clientRotation.w == -999f)
 					{
 						grabData[i].carriedRigidbody.angularVelocity = Vector3.zero;
@@ -778,7 +778,7 @@ public class NetworkPlayer : NetworkBehaviour
 		}
 		if (velocity != Vector3.zero)
 		{
-			grabData[handType].carriedRigidbody.velocity = velocity;
+			grabData[handType].carriedRigidbody.linearVelocity = velocity;
 		}
 		if (angularVelocity != Vector3.zero)
 		{

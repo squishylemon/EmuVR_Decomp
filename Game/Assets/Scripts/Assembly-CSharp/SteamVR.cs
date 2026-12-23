@@ -67,7 +67,7 @@ public class SteamVR : IDisposable
 	{
 		get
 		{
-			return XRDevice.GetNativePtr() != IntPtr.Zero;
+			return XRSettings.enabled;
 		}
 	}
 

@@ -55,11 +55,11 @@ public class ObjectGrabber : MonoBehaviour
 
 	private WaitForFixedUpdate waitForFixedUpdate = new WaitForFixedUpdate();
 
-	private static PhysicMaterial noBounceMaterial;
+	private static PhysicsMaterial noBounceMaterial;
 
 	private static List<Collider> grabbedColliders = new List<Collider>();
 
-	private static Dictionary<Collider, PhysicMaterial> physicMaterialsBackup = new Dictionary<Collider, PhysicMaterial>();
+	private static Dictionary<Collider, PhysicsMaterial> physicMaterialsBackup = new Dictionary<Collider, PhysicsMaterial>();
 
 	private static float lastRotationOverrideTime = -1f;
 
@@ -102,7 +102,7 @@ public class ObjectGrabber : MonoBehaviour
 		playerCameraTransform = PlayerVRSetup.PlayerCamera.transform;
 		grabBounds = new GrabBounds();
 		longPressControl = new LongPressControl(this);
-		noBounceMaterial = Resources.Load<PhysicMaterial>("Physic Materials/No Bounce");
+		noBounceMaterial = Resources.Load<PhysicsMaterial>("Physic Materials/No Bounce");
 		closestDistance = (PlayerVRSetup.VREnabled ? 0.16f : 0.1f);
 		StartCoroutine(UpdateBoundsCoroutine());
 	}
@@ -139,7 +139,7 @@ public class ObjectGrabber : MonoBehaviour
 			}
 			if ((bool)carriedObject && InputManager.GetButtonDown(Button.ThrowObject))
 			{
-				carriedRigidbody.velocity += playerCameraTransform.rotation * Vector3.forward * 5f;
+				carriedRigidbody.linearVelocity += playerCameraTransform.rotation * Vector3.forward * 5f;
 				Release();
 			}
 			if (!carriedObject)
@@ -309,7 +309,7 @@ public class ObjectGrabber : MonoBehaviour
 				return;
 			}
 		}
-		foreach (KeyValuePair<Collider, PhysicMaterial> item in physicMaterialsBackup)
+		foreach (KeyValuePair<Collider, PhysicsMaterial> item in physicMaterialsBackup)
 		{
 			if (item.Key != null)
 			{
@@ -365,7 +365,7 @@ public class ObjectGrabber : MonoBehaviour
 		carriedObject = null;
 		if (NetworkManager.IsClientOnly)
 		{
-			NetworkPlayer.Release(0, carriedRigidbody.velocity, carriedRigidbody.angularVelocity);
+			NetworkPlayer.Release(0, carriedRigidbody.linearVelocity, carriedRigidbody.angularVelocity);
 			carriedRigidbody.isKinematic = true;
 			NetworkPlayer.SetFlexGrabbed(carriedRigidbody.gameObject, false);
 		}
@@ -453,10 +453,10 @@ public class ObjectGrabber : MonoBehaviour
 		carriedRigidbody.MovePosition(carriedRigidbody.position + worldCenterOfMass - carriedRigidbody.worldCenterOfMass);
 		LimitHandDistance();
 		Vector3 vector2 = hand.position - carriedRigidbody.worldCenterOfMass;
-		carriedRigidbody.velocity = vector2 / Time.fixedDeltaTime * (NetworkManager.IsClientOnly ? 0.15f : 0.2f);
+		carriedRigidbody.linearVelocity = vector2 / Time.fixedDeltaTime * (NetworkManager.IsClientOnly ? 0.15f : 0.2f);
 		if (!NetworkManager.IsClientOnly)
 		{
-			carriedRigidbody.velocity += PlayerController.Rigidbody.velocity;
+			carriedRigidbody.linearVelocity += PlayerController.Rigidbody.linearVelocity;
 		}
 		if (vector2.magnitude > 1.3f)
 		{
@@ -464,7 +464,7 @@ public class ObjectGrabber : MonoBehaviour
 			if (stuckTimer > 0.3f)
 			{
 				stuckTimer = 0f;
-				carriedRigidbody.velocity = Vector3.zero;
+				carriedRigidbody.linearVelocity = Vector3.zero;
 				Release();
 			}
 		}

@@ -16,7 +16,7 @@ namespace Dissonance.Integrations.MirrorIgnorance
 
 		public DissonanceNetworkMessage(ArraySegment<byte> packet)
 		{
-			Data = packet.CopyTo(SerializationBuffers.Get());
+			Data = ArraySegmentExtensions.CopyTo(packet, SerializationBuffers.Get());
 		}
 
 		public void Deserialize([NotNull] NetworkReader reader)

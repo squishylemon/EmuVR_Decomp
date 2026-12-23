@@ -290,7 +290,7 @@ public class Phone : NetworkBehaviour
 			NetworkonHook = true;
 			handset.transform.position = socketHint.transform.position;
 			handset.transform.rotation = socketHint.transform.rotation;
-			handsetRigidbody.velocity = Vector3.zero;
+			handsetRigidbody.linearVelocity = Vector3.zero;
 			handsetRigidbody.angularVelocity = Vector3.zero;
 		}
 		else if (onHook)

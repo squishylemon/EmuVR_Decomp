@@ -14,7 +14,7 @@ namespace MadGoat.Core.Utils
 
 		public static PipelineType DetectPipeline()
 		{
-			if (GraphicsSettings.renderPipelineAsset != null)
+			if (GraphicsSettings.defaultRenderPipeline != null)
 			{
 				return PipelineType.Unsupported;
 			}

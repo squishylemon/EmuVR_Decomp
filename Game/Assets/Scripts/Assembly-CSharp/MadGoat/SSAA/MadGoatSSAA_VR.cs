@@ -25,7 +25,7 @@ namespace MadGoat.SSAA
 
 		private void OnEnable()
 		{
-			if (!XRDevice.isPresent)
+			if (!XRSettings.isDeviceActive)
 			{
 				throw new Exception("VRDevice not present or not detected");
 			}
@@ -67,7 +67,7 @@ namespace MadGoat.SSAA
 			}
 			try
 			{
-				if (!XRDevice.isPresent)
+				if (!XRSettings.isDeviceActive)
 				{
 					throw new Exception("VRDevice not present or not detected");
 				}

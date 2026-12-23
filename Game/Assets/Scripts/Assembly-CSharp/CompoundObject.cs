@@ -157,7 +157,7 @@ public class CompoundObject : NetworkBehaviour
 			}
 			else
 			{
-				CmdReplace(GetComponent<Rigidbody>().velocity);
+				CmdReplace(GetComponent<Rigidbody>().linearVelocity);
 			}
 		}
 	}
@@ -188,7 +188,7 @@ public class CompoundObject : NetworkBehaviour
 			Rigidbody[] componentsInChildren = gameObject.GetComponentsInChildren<Rigidbody>();
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].velocity = component2.velocity;
+				componentsInChildren[i].linearVelocity = component2.linearVelocity;
 			}
 		}
 		gameObject.transform.parent = base.transform.parent;
@@ -238,7 +238,7 @@ public class CompoundObject : NetworkBehaviour
 		Rigidbody component = GetComponent<Rigidbody>();
 		if (component != null && velocity != Vector3.zero)
 		{
-			component.velocity += velocity;
+			component.linearVelocity += velocity;
 		}
 		Replace();
 	}

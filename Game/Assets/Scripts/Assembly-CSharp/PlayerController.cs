@@ -563,7 +563,7 @@ public class PlayerController : MonoBehaviour
 		}
 		else
 		{
-			velocity = Quaternion.Euler(0f, 0f - head.rotation.eulerAngles.y, 0f) * rigidbody.velocity;
+			velocity = Quaternion.Euler(0f, 0f - head.rotation.eulerAngles.y, 0f) * rigidbody.linearVelocity;
 			for (int i = 0; i < 3; i++)
 			{
 				velocity[i] = Mathf.Lerp(velocity[i], direction[i] * maxSpeed, acceleration * Time.deltaTime);
@@ -605,10 +605,10 @@ public class PlayerController : MonoBehaviour
 			teleportOffset.y = 0f;
 			TeleportTarget = Vector3.zero;
 		}
-		rigidbody.velocity = Quaternion.Euler(0f, head.rotation.eulerAngles.y, 0f) * velocity;
+		rigidbody.linearVelocity = Quaternion.Euler(0f, head.rotation.eulerAngles.y, 0f) * velocity;
 		if (PlayerVRSetup.VREnabled)
 		{
-			preTransform.position = rotationTransform.position + rigidbody.velocity * Time.deltaTime + teleportOffset;
+			preTransform.position = rotationTransform.position + rigidbody.linearVelocity * Time.deltaTime + teleportOffset;
 			preTransform.rotation = rotationTransform.rotation;
 			preTransform.RotateAround(head.position, Vector3.up, rotation.x);
 			preTransform.RotateAround(head.position, head.right, 0f - rotation.y);
@@ -628,10 +628,10 @@ public class PlayerController : MonoBehaviour
 		Vector3 vector2 = new Vector3(head.position.x, 0.1f, head.position.z);
 		Vector3 vector3 = vector2 - ghost.position;
 		ghost.rotation = Quaternion.identity;
-		ghost.velocity = vector3 * 100f;
+		ghost.linearVelocity = vector3 * 100f;
 		if (PlayerVRSetup.VREnabled && vector3.sqrMagnitude > 0.075f)
 		{
-			ghost.velocity = Vector3.zero;
+			ghost.linearVelocity = Vector3.zero;
 			ghost.position = vector2;
 		}
 		body.position = new Vector3(ghost.transform.position.x, 0.1f, ghost.transform.position.z);

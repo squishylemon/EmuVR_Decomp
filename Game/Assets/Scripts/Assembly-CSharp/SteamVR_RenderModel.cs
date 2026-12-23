@@ -97,7 +97,7 @@ public class SteamVR_RenderModel : MonoBehaviour
 
 	private SteamVR_Events.Action modelSkinSettingsHaveChangedAction;
 
-	private Dictionary<int, string> nameCache;
+	private Dictionary<EntityId, string> nameCache;
 
 	public string renderModelName { get; private set; }
 
@@ -583,16 +583,16 @@ public class SteamVR_RenderModel : MonoBehaviour
 		VRControllerState_t pControllerState = ((index != SteamVR_TrackedObject.EIndex.None) ? SteamVR_Controller.Input((int)index).GetState() : default(VRControllerState_t));
 		if (nameCache == null)
 		{
-			nameCache = new Dictionary<int, string>();
+			nameCache = new Dictionary<EntityId, string>();
 		}
 		for (int i = 0; i < transform.childCount; i++)
 		{
 			Transform child = transform.GetChild(i);
 			string value;
-			if (!nameCache.TryGetValue(child.GetInstanceID(), out value))
+			if (!nameCache.TryGetValue(child.GetEntityId(), out value))
 			{
 				value = child.name;
-				nameCache.Add(child.GetInstanceID(), value);
+				nameCache.Add(child.GetEntityId(), value);
 			}
 			RenderModel_ComponentState_t pComponentState = default(RenderModel_ComponentState_t);
 			if (renderModels.GetComponentState(renderModelName, value, ref pControllerState, ref controllerModeState, ref pComponentState))

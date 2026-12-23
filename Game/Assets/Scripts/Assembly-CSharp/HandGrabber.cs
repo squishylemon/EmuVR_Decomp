@@ -575,7 +575,7 @@ public class HandGrabber : MonoBehaviour
 			return;
 		}
 		Vector3 vector3 = vector2 - grabbedRigidbody.position;
-		grabbedRigidbody.velocity = vector3 / Time.deltaTime;
+		grabbedRigidbody.linearVelocity = vector3 / Time.deltaTime;
 		grabbedRigidbody.angularVelocity = Utils.RotationDelta(grabbedRigidbody.rotation, quaternion);
 		float magnitude = vector3.magnitude;
 		if (magnitude > 0.08f)

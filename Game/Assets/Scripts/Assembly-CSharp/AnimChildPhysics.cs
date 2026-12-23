@@ -24,7 +24,7 @@ public class AnimChildPhysics : MonoBehaviour
 			Object.DestroyImmediate(this);
 			return;
 		}
-		animator.updateMode = AnimatorUpdateMode.AnimatePhysics;
+		animator.updateMode = AnimatorUpdateMode.Fixed;
 		localPosition = base.transform.localPosition;
 		localRotation = base.transform.localRotation;
 		base.gameObject.GetComponentsInChildren(colliders);

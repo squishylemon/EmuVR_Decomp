@@ -94,7 +94,7 @@ public class MipmapStreamingController : MonoBehaviour
 					Vector2 textureScale = material.GetTextureScale(textureNameId);
 					mipMetric.data.Add(new MipMetric.Data
 					{
-						id = texture2D.GetInstanceID(),
+						id = texture2D.GetEntityId().GetHashCode(),
 						texture = texture2D,
 						uvMetric = num / (textureScale.x * textureScale.y),
 						texels = texture2D.width * texture2D.height,

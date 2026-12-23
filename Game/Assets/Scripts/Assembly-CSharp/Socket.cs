@@ -346,7 +346,7 @@ public class Socket : MonoBehaviour
 			if ((object)obj != null)
 			{
 				Rigidbody component = obj.GetComponent<Rigidbody>();
-				if ((((object)component != null) ? new float?(component.velocity.magnitude) : ((float?)null)) >= 1f)
+				if ((((object)component != null) ? new float?(component.linearVelocity.magnitude) : ((float?)null)) >= 1f)
 				{
 					NetworkPlayer.Instance.CmdAddThrowInserter(gameMedium.gameObject);
 				}

@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class ToyWheels : MonoBehaviour
 {
-	private static PhysicMaterial physicMaterial;
+	private static PhysicsMaterial physicMaterial;
 
 	[SerializeField]
 	private List<SphereCollider> wheels;
@@ -19,16 +19,16 @@ public class ToyWheels : MonoBehaviour
 	{
 		if (physicMaterial == null)
 		{
-			physicMaterial = Resources.Load<PhysicMaterial>("Physic Materials/Toy Wheels");
+			physicMaterial = Resources.Load<PhysicsMaterial>("Physic Materials/Toy Wheels");
 		}
 		if ((rigidbody = GetComponent<Rigidbody>()) == null)
 		{
 			Object.Destroy(this);
 			return;
 		}
-		if (rigidbody.drag == 0f)
+		if (rigidbody.linearDamping == 0f)
 		{
-			rigidbody.drag = 0.5f;
+			rigidbody.linearDamping = 0.5f;
 		}
 		if (customForwardDirection == null)
 		{

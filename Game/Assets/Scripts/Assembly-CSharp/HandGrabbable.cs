@@ -174,7 +174,7 @@ public class HandGrabbable : MonoBehaviour
 			}
 			DelayedDiscreteCollision.Add(rigidBody);
 		}
-		rigidBody.velocity = linearVelocity;
+		rigidBody.linearVelocity = linearVelocity;
 		rigidBody.angularVelocity = angularVelocity;
 		IgnoreHandCollision(false);
 		if (!grabbedBy.IsOffhanding)
