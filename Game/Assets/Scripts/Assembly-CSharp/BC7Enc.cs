@@ -1,9 +1,6 @@
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.IO;
-using System.Runtime.CompilerServices;
-using System.Runtime.ExceptionServices;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
@@ -14,676 +11,6 @@ using UnityEngine.Rendering;
 
 public static class BC7Enc
 {
-	[CompilerGenerated]
-	private sealed class _003C_003Ec__DisplayClass11_0
-	{
-		public CancellationToken token;
-
-		public bool clearTexture;
-
-		public RenderTexture rt;
-
-		public Action<Texture2D> onDone;
-
-		public TextureFormat fmt;
-
-		public int compressionLevel;
-
-		public SendOrPostCallback _003C_003E9__1;
-
-		public SendOrPostCallback _003C_003E9__2;
-
-		public SendOrPostCallback _003C_003E9__5;
-
-		public SendOrPostCallback _003C_003E9__6;
-
-		public SendOrPostCallback _003C_003E9__7;
-
-		public SendOrPostCallback _003C_003E9__4;
-
-		public SendOrPostCallback _003C_003E9__9;
-
-		internal void _003CEncode_003Eb__0(AsyncGPUReadbackRequest req)
-		{
-			_003C_003Ec__DisplayClass11_1 CS_0024_003C_003E8__locals11 = new _003C_003Ec__DisplayClass11_1();
-			CS_0024_003C_003E8__locals11.CS_0024_003C_003E8__locals1 = this;
-			if (token.IsCancellationRequested)
-			{
-				if (clearTexture)
-				{
-					RenderTexture.ReleaseTemporary(rt);
-				}
-				mainSyncContext.Post((object _) =>
-				{
-					Action<Texture2D> action = onDone;
-					if (action != null)
-					{
-						action(null);
-					}
-				}, null);
-				return;
-			}
-			if (req.hasError)
-			{
-				UnityEngine.Debug.LogError("GPU readback error");
-				if (clearTexture)
-				{
-					RenderTexture.ReleaseTemporary(rt);
-				}
-				mainSyncContext.Post((object _) =>
-				{
-					Action<Texture2D> action = onDone;
-					if (action != null)
-					{
-						action(null);
-					}
-				}, null);
-				return;
-			}
-			NativeArray<byte> data = req.GetData<byte>();
-			CS_0024_003C_003E8__locals11.width = req.width;
-			CS_0024_003C_003E8__locals11.height = req.height;
-			int num = ((fmt == TextureFormat.DXT1) ? 8 : 16);
-			int num2 = 0;
-			int num3 = CS_0024_003C_003E8__locals11.width;
-			int num4 = CS_0024_003C_003E8__locals11.height;
-			CS_0024_003C_003E8__locals11.mipCount = 1;
-			while (true)
-			{
-				int num5 = (num3 + 3) / 4;
-				int num6 = (num4 + 3) / 4;
-				num2 += num5 * num6 * num;
-				if (num3 == 1 && num4 == 1)
-				{
-					break;
-				}
-				num3 = Math.Max(1, num3 >> 1);
-				num4 = Math.Max(1, num4 >> 1);
-				if (++CS_0024_003C_003E8__locals11.mipCount >= 32)
-				{
-					UnityEngine.Debug.LogWarning("BC7Encoder: Too many mipmaps");
-					break;
-				}
-			}
-			CS_0024_003C_003E8__locals11.srcBuffer = new byte[data.Length];
-			data.CopyTo(CS_0024_003C_003E8__locals11.srcBuffer);
-			CS_0024_003C_003E8__locals11.outBuffer = new byte[num2];
-			if (clearTexture)
-			{
-				RenderTexture.ReleaseTemporary(rt);
-			}
-			Task.Run([AsyncStateMachine(typeof(_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed))] () =>
-			{
-				_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed stateMachine = default(_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed);
-				stateMachine._003C_003E4__this = CS_0024_003C_003E8__locals11;
-				stateMachine._003C_003Et__builder = AsyncTaskMethodBuilder.Create();
-				stateMachine._003C_003E1__state = -1;
-				AsyncTaskMethodBuilder asyncTaskMethodBuilder = stateMachine._003C_003Et__builder;
-				asyncTaskMethodBuilder.Start(ref stateMachine);
-				return stateMachine._003C_003Et__builder.Task;
-			});
-		}
-
-		internal void _003CEncode_003Eb__1(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__2(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__5(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__6(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__7(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__4(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CEncode_003Eb__9(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-	}
-
-	[CompilerGenerated]
-	private sealed class _003C_003Ec__DisplayClass11_1
-	{
-		[StructLayout(LayoutKind.Auto)]
-		private struct _003C_003CEncode_003Eb__3_003Ed : IAsyncStateMachine
-		{
-			public int _003C_003E1__state;
-
-			public AsyncTaskMethodBuilder _003C_003Et__builder;
-
-			public _003C_003Ec__DisplayClass11_1 _003C_003E4__this;
-
-			private ConfiguredTaskAwaitable.ConfiguredTaskAwaiter _003C_003Eu__1;
-
-			private object _003C_003E7__wrap1;
-
-			private int _003C_003E7__wrap2;
-
-			private void MoveNext()
-			{
-				int num = _003C_003E1__state;
-				_003C_003Ec__DisplayClass11_1 CS_0024_003C_003E8__locals21 = _003C_003E4__this;
-				try
-				{
-					ConfiguredTaskAwaitable.ConfiguredTaskAwaiter awaiter;
-					if (num != 0)
-					{
-						if (num == 1)
-						{
-							awaiter = _003C_003Eu__1;
-							_003C_003Eu__1 = default(ConfiguredTaskAwaitable.ConfiguredTaskAwaiter);
-							num = (_003C_003E1__state = -1);
-							goto IL_02f2;
-						}
-						awaiter = semaphore.WaitAsync(CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.token).ConfigureAwait(false).GetAwaiter();
-						if (!awaiter.IsCompleted)
-						{
-							num = (_003C_003E1__state = 0);
-							_003C_003Eu__1 = awaiter;
-							_003C_003Et__builder.AwaitUnsafeOnCompleted(ref awaiter, ref this);
-							return;
-						}
-					}
-					else
-					{
-						awaiter = _003C_003Eu__1;
-						_003C_003Eu__1 = default(ConfiguredTaskAwaitable.ConfiguredTaskAwaiter);
-						num = (_003C_003E1__state = -1);
-					}
-					awaiter.GetResult();
-					_003C_003E7__wrap1 = null;
-					_003C_003E7__wrap2 = 0;
-					try
-					{
-						try
-						{
-							if (CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.token.IsCancellationRequested)
-							{
-								mainSyncContext.Post((object _) =>
-								{
-									Action<Texture2D> action = CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone;
-									if (action != null)
-									{
-										action(null);
-									}
-								}, null);
-								goto IL_027c;
-							}
-							if (EncodeWrapper(CS_0024_003C_003E8__locals21.srcBuffer, CS_0024_003C_003E8__locals21.width, CS_0024_003C_003E8__locals21.height, CS_0024_003C_003E8__locals21.outBuffer, CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.fmt, CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.compressionLevel, CS_0024_003C_003E8__locals21.mipCount > 1) <= 0)
-							{
-								mainSyncContext.Post((object _) =>
-								{
-									Action<Texture2D> action = CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone;
-									if (action != null)
-									{
-										action(null);
-									}
-								}, null);
-								goto IL_027c;
-							}
-							if (CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.token.IsCancellationRequested)
-							{
-								mainSyncContext.Post((object _) =>
-								{
-									Action<Texture2D> action = CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone;
-									if (action != null)
-									{
-										action(null);
-									}
-								}, null);
-								goto IL_027c;
-							}
-							mainSyncContext.Post((object _) =>
-							{
-								CreateTexture(CS_0024_003C_003E8__locals21.outBuffer, CS_0024_003C_003E8__locals21.width, CS_0024_003C_003E8__locals21.height, CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.fmt, CS_0024_003C_003E8__locals21.mipCount > 1, CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone);
-							}, null);
-						}
-						catch (OperationCanceledException)
-						{
-							mainSyncContext.Post((object _) =>
-							{
-								Action<Texture2D> action = CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone;
-								if (action != null)
-								{
-									action(null);
-								}
-							}, null);
-						}
-						catch (Exception ex2)
-						{
-							if (!(ex2 is OperationCanceledException))
-							{
-								UnityEngine.Debug.LogException(ex2);
-							}
-							mainSyncContext.Post((object _) =>
-							{
-								Action<Texture2D> action = CS_0024_003C_003E8__locals21.CS_0024_003C_003E8__locals1.onDone;
-								if (action != null)
-								{
-									action(null);
-								}
-							}, null);
-						}
-						goto end_IL_0099;
-						IL_027c:
-						_003C_003E7__wrap2 = 1;
-						end_IL_0099:;
-					}
-					catch (object obj)
-					{
-						_003C_003E7__wrap1 = obj;
-					}
-					awaiter = Task.Delay(167).ConfigureAwait(false).GetAwaiter();
-					if (!awaiter.IsCompleted)
-					{
-						num = (_003C_003E1__state = 1);
-						_003C_003Eu__1 = awaiter;
-						_003C_003Et__builder.AwaitUnsafeOnCompleted(ref awaiter, ref this);
-						return;
-					}
-					goto IL_02f2;
-					IL_02f2:
-					awaiter.GetResult();
-					semaphore.Release();
-					object obj2 = _003C_003E7__wrap1;
-					if (obj2 != null)
-					{
-						Exception obj3 = obj2 as Exception;
-						if (obj3 == null)
-						{
-							throw obj2;
-						}
-						ExceptionDispatchInfo.Capture(obj3).Throw();
-					}
-					int num2 = _003C_003E7__wrap2;
-					if (num2 != 1)
-					{
-						_003C_003E7__wrap1 = null;
-					}
-				}
-				catch (Exception exception)
-				{
-					_003C_003E1__state = -2;
-					_003C_003Et__builder.SetException(exception);
-					return;
-				}
-				_003C_003E1__state = -2;
-				_003C_003Et__builder.SetResult();
-			}
-
-			void IAsyncStateMachine.MoveNext()
-			{
-				//ILSpy generated this explicit interface implementation from .override directive in MoveNext
-				this.MoveNext();
-			}
-
-			[DebuggerHidden]
-			private void SetStateMachine(IAsyncStateMachine stateMachine)
-			{
-				_003C_003Et__builder.SetStateMachine(stateMachine);
-			}
-
-			void IAsyncStateMachine.SetStateMachine(IAsyncStateMachine stateMachine)
-			{
-				//ILSpy generated this explicit interface implementation from .override directive in SetStateMachine
-				this.SetStateMachine(stateMachine);
-			}
-		}
-
-		public byte[] srcBuffer;
-
-		public int width;
-
-		public int height;
-
-		public byte[] outBuffer;
-
-		public int mipCount;
-
-		public _003C_003Ec__DisplayClass11_0 CS_0024_003C_003E8__locals1;
-
-		public SendOrPostCallback _003C_003E9__8;
-
-		[AsyncStateMachine(typeof(_003C_003CEncode_003Eb__3_003Ed))]
-		internal Task _003CEncode_003Eb__3()
-		{
-			_003C_003CEncode_003Eb__3_003Ed stateMachine = default(_003C_003CEncode_003Eb__3_003Ed);
-			stateMachine._003C_003E4__this = this;
-			stateMachine._003C_003Et__builder = AsyncTaskMethodBuilder.Create();
-			stateMachine._003C_003E1__state = -1;
-			AsyncTaskMethodBuilder asyncTaskMethodBuilder = stateMachine._003C_003Et__builder;
-			asyncTaskMethodBuilder.Start(ref stateMachine);
-			return stateMachine._003C_003Et__builder.Task;
-		}
-
-		internal void _003CEncode_003Eb__8(object _)
-		{
-			CreateTexture(outBuffer, width, height, CS_0024_003C_003E8__locals1.fmt, mipCount > 1, CS_0024_003C_003E8__locals1.onDone);
-		}
-	}
-
-	[CompilerGenerated]
-	private sealed class _003C_003Ec__DisplayClass15_0
-	{
-		[StructLayout(LayoutKind.Auto)]
-		private struct _003C_003CLoadDDS_003Eb__0_003Ed : IAsyncStateMachine
-		{
-			public int _003C_003E1__state;
-
-			public AsyncTaskMethodBuilder _003C_003Et__builder;
-
-			public _003C_003Ec__DisplayClass15_0 _003C_003E4__this;
-
-			private ConfiguredTaskAwaitable.ConfiguredTaskAwaiter _003C_003Eu__1;
-
-			private void MoveNext()
-			{
-				int num = _003C_003E1__state;
-				_003C_003Ec__DisplayClass15_0 obj = _003C_003E4__this;
-				try
-				{
-					if (num != 0)
-					{
-						goto IL_0075;
-					}
-					ConfiguredTaskAwaitable.ConfiguredTaskAwaiter awaiter = _003C_003Eu__1;
-					_003C_003Eu__1 = default(ConfiguredTaskAwaitable.ConfiguredTaskAwaiter);
-					num = (_003C_003E1__state = -1);
-					goto IL_006e;
-					IL_006e:
-					awaiter.GetResult();
-					goto IL_0075;
-					IL_0075:
-					if (IsSaving(obj.path))
-					{
-						awaiter = Task.Delay(100).ConfigureAwait(false).GetAwaiter();
-						if (!awaiter.IsCompleted)
-						{
-							num = (_003C_003E1__state = 0);
-							_003C_003Eu__1 = awaiter;
-							_003C_003Et__builder.AwaitUnsafeOnCompleted(ref awaiter, ref this);
-							return;
-						}
-						goto IL_006e;
-					}
-					LoadDDS(obj.filename, obj.onDone);
-				}
-				catch (Exception exception)
-				{
-					_003C_003E1__state = -2;
-					_003C_003Et__builder.SetException(exception);
-					return;
-				}
-				_003C_003E1__state = -2;
-				_003C_003Et__builder.SetResult();
-			}
-
-			void IAsyncStateMachine.MoveNext()
-			{
-				//ILSpy generated this explicit interface implementation from .override directive in MoveNext
-				this.MoveNext();
-			}
-
-			[DebuggerHidden]
-			private void SetStateMachine(IAsyncStateMachine stateMachine)
-			{
-				_003C_003Et__builder.SetStateMachine(stateMachine);
-			}
-
-			void IAsyncStateMachine.SetStateMachine(IAsyncStateMachine stateMachine)
-			{
-				//ILSpy generated this explicit interface implementation from .override directive in SetStateMachine
-				this.SetStateMachine(stateMachine);
-			}
-		}
-
-		public string path;
-
-		public string filename;
-
-		public Action<Texture2D> onDone;
-
-		public bool isAsync;
-
-		[AsyncStateMachine(typeof(_003C_003CLoadDDS_003Eb__0_003Ed))]
-		internal Task _003CLoadDDS_003Eb__0()
-		{
-			_003C_003CLoadDDS_003Eb__0_003Ed stateMachine = default(_003C_003CLoadDDS_003Eb__0_003Ed);
-			stateMachine._003C_003E4__this = this;
-			stateMachine._003C_003Et__builder = AsyncTaskMethodBuilder.Create();
-			stateMachine._003C_003E1__state = -1;
-			AsyncTaskMethodBuilder asyncTaskMethodBuilder = stateMachine._003C_003Et__builder;
-			asyncTaskMethodBuilder.Start(ref stateMachine);
-			return stateMachine._003C_003Et__builder.Task;
-		}
-
-		internal void _003CLoadDDS_003Eb__1()
-		{
-			_003CLoadDDS_003Eg__Internal_007C2();
-		}
-
-		internal void _003CLoadDDS_003Eg__Internal_007C2()
-		{
-			try
-			{
-				int height;
-				int width;
-				uint mipCount;
-				TextureFormat fmt;
-				byte[] buffer;
-				using (FileStream fileStream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read))
-				{
-					using (BinaryReader binaryReader = new BinaryReader(fileStream))
-					{
-						byte[] array = binaryReader.ReadBytes(4);
-						if (fileStream.Length <= 128 || array == null || array.Length != 4 || array[0] != 68 || array[1] != 68 || array[2] != 83 || array[3] != 32)
-						{
-							throw new InvalidDataException("Not a DDS file");
-						}
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						height = (int)binaryReader.ReadUInt32();
-						width = (int)binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						mipCount = Math.Max(binaryReader.ReadUInt32(), 1u);
-						for (int i = 0; i < 10; i++)
-						{
-							binaryReader.ReadUInt32();
-						}
-						uint num = binaryReader.ReadUInt32();
-						int num2 = 2 << (int)(num % 4 + 8);
-						int customTextureMaxResolution = Settings.CustomTextureMaxResolution;
-						int num3 = (int)(num / 4);
-						customTextureMaxResolution = Mathf.Min(customTextureMaxResolution << num3, 2048);
-						int num4 = Mathf.Max(width, height, 512);
-						if (num4 > customTextureMaxResolution || (num4 < customTextureMaxResolution && num2 > num4))
-						{
-							if (isAsync)
-							{
-								mainSyncContext.Post((object _) =>
-								{
-									Action<Texture2D> action3 = onDone;
-									if (action3 != null)
-									{
-										action3(null);
-									}
-								}, null);
-							}
-							else
-							{
-								Action<Texture2D> action = onDone;
-								if (action != null)
-								{
-									action(null);
-								}
-							}
-							return;
-						}
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						string text = Encoding.ASCII.GetString(binaryReader.ReadBytes(4));
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						binaryReader.ReadUInt32();
-						bool num5 = text == "DX10";
-						uint num6 = 0u;
-						if (num5)
-						{
-							num6 = binaryReader.ReadUInt32();
-							binaryReader.ReadUInt32();
-							binaryReader.ReadUInt32();
-							binaryReader.ReadUInt32();
-							binaryReader.ReadUInt32();
-						}
-						if (!num5)
-						{
-							if (text == "DXT1")
-							{
-								fmt = TextureFormat.DXT1;
-							}
-							else
-							{
-								if (!(text == "DXT5"))
-								{
-									throw new InvalidDataException("Unsupported FOURCC: " + text);
-								}
-								fmt = TextureFormat.DXT5;
-							}
-						}
-						else
-						{
-							switch (num6)
-							{
-							case 98u:
-							case 99u:
-								fmt = TextureFormat.BC7;
-								break;
-							case 71u:
-								fmt = TextureFormat.DXT1;
-								break;
-							case 77u:
-								fmt = TextureFormat.DXT5;
-								break;
-							default:
-								throw new InvalidDataException("Unsupported DXGI format: " + num6);
-							}
-						}
-						long position = fileStream.Position;
-						long num7 = fileStream.Length - position;
-						buffer = binaryReader.ReadBytes((int)num7);
-					}
-				}
-				if (isAsync)
-				{
-					mainSyncContext.Post((object _) =>
-					{
-						CreateTexture(buffer, width, height, fmt, mipCount > 1, onDone);
-					}, null);
-				}
-				else
-				{
-					CreateTexture(buffer, width, height, fmt, mipCount > 1, onDone);
-				}
-			}
-			catch (Exception exception)
-			{
-				UnityEngine.Debug.LogException(exception);
-				if (isAsync)
-				{
-					mainSyncContext.Post((object _) =>
-					{
-						Action<Texture2D> action3 = onDone;
-						if (action3 != null)
-						{
-							action3(null);
-						}
-					}, null);
-				}
-				else
-				{
-					Action<Texture2D> action2 = onDone;
-					if (action2 != null)
-					{
-						action2(null);
-					}
-				}
-			}
-		}
-
-		internal void _003CLoadDDS_003Eb__4(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-
-		internal void _003CLoadDDS_003Eb__5(object _)
-		{
-			Action<Texture2D> action = onDone;
-			if (action != null)
-			{
-				action(null);
-			}
-		}
-	}
-
 	private const int THREADS = 1;
 
 	private static string localCacheFolder = Path.GetFullPath("Saved Data/Cache/Local/");
@@ -732,11 +59,8 @@ public static class BC7Enc
 			mainSyncContext = SynchronizationContext.Current;
 		}
 		CancellationToken token = encodeCts.Token;
-		_003C_003Ec__DisplayClass11_0 CS_0024_003C_003E8__locals2;
 		AsyncGPUReadback.Request(rt, 0, TextureFormat.RGBA32, (AsyncGPUReadbackRequest req) =>
 		{
-			_003C_003Ec__DisplayClass11_1 CS_0024_003C_003E8__locals12 = new _003C_003Ec__DisplayClass11_1();
-			CS_0024_003C_003E8__locals12.CS_0024_003C_003E8__locals1 = CS_0024_003C_003E8__locals2;
 			if (token.IsCancellationRequested)
 			{
 				if (clearTexture)
@@ -771,13 +95,13 @@ public static class BC7Enc
 			else
 			{
 				NativeArray<byte> data = req.GetData<byte>();
-				CS_0024_003C_003E8__locals12.width = req.width;
-				CS_0024_003C_003E8__locals12.height = req.height;
+				int width = req.width;
+				int height = req.height;
 				int num = ((fmt == TextureFormat.DXT1) ? 8 : 16);
 				int num2 = 0;
-				int num3 = CS_0024_003C_003E8__locals12.width;
-				int num4 = CS_0024_003C_003E8__locals12.height;
-				CS_0024_003C_003E8__locals12.mipCount = 1;
+				int num3 = width;
+				int num4 = height;
+				int mipCount = 1;
 				while (true)
 				{
 					int num5 = (num3 + 3) / 4;
@@ -789,31 +113,72 @@ public static class BC7Enc
 					}
 					num3 = Math.Max(1, num3 >> 1);
 					num4 = Math.Max(1, num4 >> 1);
-					if (++CS_0024_003C_003E8__locals12.mipCount >= 32)
+					if (++mipCount >= 32)
 					{
 						UnityEngine.Debug.LogWarning("BC7Encoder: Too many mipmaps");
 						break;
 					}
 				}
-				CS_0024_003C_003E8__locals12.srcBuffer = new byte[data.Length];
-				data.CopyTo(CS_0024_003C_003E8__locals12.srcBuffer);
-				CS_0024_003C_003E8__locals12.outBuffer = new byte[num2];
+				byte[] srcBuffer = new byte[data.Length];
+				data.CopyTo(srcBuffer);
+				byte[] outBuffer = new byte[num2];
 				if (clearTexture)
 				{
 					RenderTexture.ReleaseTemporary(rt);
 				}
-				Task.Run([AsyncStateMachine(typeof(_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed))] () =>
+				Task.Run(async () =>
 				{
-					_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed stateMachine = default(_003C_003Ec__DisplayClass11_1._003C_003CEncode_003Eb__3_003Ed);
-					stateMachine._003C_003E4__this = CS_0024_003C_003E8__locals12;
-					stateMachine._003C_003Et__builder = AsyncTaskMethodBuilder.Create();
-					stateMachine._003C_003E1__state = -1;
-					AsyncTaskMethodBuilder asyncTaskMethodBuilder = stateMachine._003C_003Et__builder;
-					asyncTaskMethodBuilder.Start(ref stateMachine);
-					return stateMachine._003C_003Et__builder.Task;
+					await semaphore.WaitAsync(token).ConfigureAwait(false);
+					try
+					{
+						if (token.IsCancellationRequested)
+						{
+							PostResult(onDone, null);
+							return;
+						}
+						if (EncodeWrapper(srcBuffer, width, height, outBuffer, fmt, compressionLevel, mipCount > 1) <= 0)
+						{
+							PostResult(onDone, null);
+							return;
+						}
+						if (token.IsCancellationRequested)
+						{
+							PostResult(onDone, null);
+							return;
+						}
+						mainSyncContext.Post((object _) =>
+						{
+							CreateTexture(outBuffer, width, height, fmt, mipCount > 1, onDone);
+						}, null);
+					}
+					catch (OperationCanceledException)
+					{
+						PostResult(onDone, null);
+					}
+					catch (Exception exception)
+					{
+						UnityEngine.Debug.LogException(exception);
+						PostResult(onDone, null);
+					}
+					finally
+					{
+						await Task.Delay(167).ConfigureAwait(false);
+						semaphore.Release();
+					}
 				});
 			}
 		});
+	}
+
+	private static void PostResult(Action<Texture2D> onDone, Texture2D texture)
+	{
+		mainSyncContext.Post((object _) =>
+		{
+			if (onDone != null)
+			{
+				onDone(texture);
+			}
+		}, null);
 	}
 
 	private static int EncodeWrapper(byte[] srcBuffer, int width, int height, byte[] outBuffer, TextureFormat fmt, int level, bool genMips)
@@ -1041,27 +406,22 @@ public static class BC7Enc
 
 	public static void LoadDDS(string filename, Action<Texture2D> onDone)
 	{
-		_003C_003Ec__DisplayClass15_0 CS_0024_003C_003E8__locals13 = new _003C_003Ec__DisplayClass15_0();
-		CS_0024_003C_003E8__locals13.filename = filename;
-		CS_0024_003C_003E8__locals13.onDone = onDone;
-		CS_0024_003C_003E8__locals13.path = localCacheFolder + CS_0024_003C_003E8__locals13.filename + extension;
-		if (IsSaving(CS_0024_003C_003E8__locals13.path))
+		string path = localCacheFolder + filename + extension;
+		if (IsSaving(path))
 		{
-			Task.Run([AsyncStateMachine(typeof(_003C_003Ec__DisplayClass15_0._003C_003CLoadDDS_003Eb__0_003Ed))] () =>
+			Task.Run(async () =>
 			{
-				_003C_003Ec__DisplayClass15_0._003C_003CLoadDDS_003Eb__0_003Ed stateMachine = default(_003C_003Ec__DisplayClass15_0._003C_003CLoadDDS_003Eb__0_003Ed);
-				stateMachine._003C_003E4__this = CS_0024_003C_003E8__locals13;
-				stateMachine._003C_003Et__builder = AsyncTaskMethodBuilder.Create();
-				stateMachine._003C_003E1__state = -1;
-				AsyncTaskMethodBuilder asyncTaskMethodBuilder = stateMachine._003C_003Et__builder;
-				asyncTaskMethodBuilder.Start(ref stateMachine);
-				return stateMachine._003C_003Et__builder.Task;
+				while (IsSaving(path))
+				{
+					await Task.Delay(100).ConfigureAwait(false);
+				}
+				LoadDDS(filename, onDone);
 			});
 			return;
 		}
-		if (!File.Exists(CS_0024_003C_003E8__locals13.path))
+		if (!File.Exists(path))
 		{
-			Action<Texture2D> action = CS_0024_003C_003E8__locals13.onDone;
+			Action<Texture2D> action = onDone;
 			if (action != null)
 			{
 				action(null);
@@ -1075,25 +435,180 @@ public static class BC7Enc
 		long num = 0L;
 		try
 		{
-			num = new FileInfo(CS_0024_003C_003E8__locals13.path).Length;
+			num = new FileInfo(path).Length;
 		}
 		catch
 		{
 		}
-		CS_0024_003C_003E8__locals13.isAsync = num > 8388608;
-		if (CS_0024_003C_003E8__locals13.isAsync)
+		bool isAsync = num > 8388608;
+		if (isAsync)
 		{
 			Task.Run(() =>
 			{
-				CS_0024_003C_003E8__locals13._003CLoadDDS_003Eg__Internal_007C2();
+				ReadDDS(path, onDone, isAsync);
 			});
 		}
 		else
 		{
-			CS_0024_003C_003E8__locals13._003CLoadDDS_003Eg__Internal_007C2();
+			ReadDDS(path, onDone, isAsync);
 		}
 	}
 
+	private static void ReadDDS(string path, Action<Texture2D> onDone, bool isAsync)
+	{
+		try
+		{
+			int height;
+			int width;
+			uint mipCount;
+			TextureFormat fmt;
+			byte[] buffer;
+			using (FileStream fileStream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read))
+			{
+				using (BinaryReader binaryReader = new BinaryReader(fileStream))
+				{
+					byte[] array = binaryReader.ReadBytes(4);
+					if (fileStream.Length <= 128 || array == null || array.Length != 4 || array[0] != 68 || array[1] != 68 || array[2] != 83 || array[3] != 32)
+					{
+						throw new InvalidDataException("Not a DDS file");
+					}
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					height = (int)binaryReader.ReadUInt32();
+					width = (int)binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					mipCount = Math.Max(binaryReader.ReadUInt32(), 1u);
+					for (int i = 0; i < 10; i++)
+					{
+						binaryReader.ReadUInt32();
+					}
+					uint num = binaryReader.ReadUInt32();
+					int num2 = 2 << (int)(num % 4 + 8);
+					int customTextureMaxResolution = Settings.CustomTextureMaxResolution;
+					int num3 = (int)(num / 4);
+					customTextureMaxResolution = Mathf.Min(customTextureMaxResolution << num3, 2048);
+					int num4 = Mathf.Max(width, height, 512);
+					if (num4 > customTextureMaxResolution || (num4 < customTextureMaxResolution && num2 > num4))
+					{
+						if (isAsync)
+						{
+							mainSyncContext.Post((object _) =>
+							{
+								Action<Texture2D> action3 = onDone;
+								if (action3 != null)
+								{
+									action3(null);
+								}
+							}, null);
+						}
+						else
+						{
+							Action<Texture2D> action = onDone;
+							if (action != null)
+							{
+								action(null);
+							}
+						}
+						return;
+					}
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					string text = Encoding.ASCII.GetString(binaryReader.ReadBytes(4));
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					binaryReader.ReadUInt32();
+					bool num5 = text == "DX10";
+					uint num6 = 0u;
+					if (num5)
+					{
+						num6 = binaryReader.ReadUInt32();
+						binaryReader.ReadUInt32();
+						binaryReader.ReadUInt32();
+						binaryReader.ReadUInt32();
+						binaryReader.ReadUInt32();
+					}
+					if (!num5)
+					{
+						if (text == "DXT1")
+						{
+							fmt = TextureFormat.DXT1;
+						}
+						else
+						{
+							if (!(text == "DXT5"))
+							{
+								throw new InvalidDataException("Unsupported FOURCC: " + text);
+							}
+							fmt = TextureFormat.DXT5;
+						}
+					}
+					else
+					{
+						switch (num6)
+						{
+						case 98u:
+						case 99u:
+							fmt = TextureFormat.BC7;
+							break;
+						case 71u:
+							fmt = TextureFormat.DXT1;
+							break;
+						case 77u:
+							fmt = TextureFormat.DXT5;
+							break;
+						default:
+							throw new InvalidDataException("Unsupported DXGI format: " + num6);
+						}
+					}
+					long position = fileStream.Position;
+					long num7 = fileStream.Length - position;
+					buffer = binaryReader.ReadBytes((int)num7);
+				}
+			}
+			if (isAsync)
+			{
+				mainSyncContext.Post((object _) =>
+				{
+					CreateTexture(buffer, width, height, fmt, mipCount > 1, onDone);
+				}, null);
+			}
+			else
+			{
+				CreateTexture(buffer, width, height, fmt, mipCount > 1, onDone);
+			}
+		}
+		catch (Exception exception)
+		{
+			UnityEngine.Debug.LogException(exception);
+			if (isAsync)
+			{
+				mainSyncContext.Post((object _) =>
+				{
+					Action<Texture2D> action3 = onDone;
+					if (action3 != null)
+					{
+						action3(null);
+					}
+				}, null);
+			}
+			else
+			{
+				Action<Texture2D> action2 = onDone;
+				if (action2 != null)
+				{
+					action2(null);
+				}
+			}
+		}
+	}
 	public static Texture2D GenerateColorTexture(Color color, int width, int height, TextureFormat fmt)
 	{
 		if (width <= 0 || height <= 0)

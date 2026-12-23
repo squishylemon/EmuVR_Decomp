@@ -1194,8 +1194,7 @@ public class NetworkPlayer : NetworkBehaviour
 		NetworkWriterPool.Recycle(writer);
 	}
 
-	[return: TupleElementNames(new string[] { "gameObject", "childIndex" })]
-	public static ValueTuple<GameObject, int> PackNetworkObject(GameObject gameObject)
+	public static (GameObject gameObject, int childIndex) PackNetworkObject(GameObject gameObject)
 	{
 		int item = -1;
 		if (!gameObject.GetComponent<NetworkIdentity>() && (bool)gameObject.transform.parent.GetComponent<NetworkIdentity>())
@@ -1215,8 +1214,7 @@ public class NetworkPlayer : NetworkBehaviour
 		return gameObject.transform.GetChild(childIndex).gameObject;
 	}
 
-	[return: TupleElementNames(new string[] { "gameObject", "childIndex" })]
-	public static ValueTuple<GameObject, int> PackPlug(CablePlug plug)
+	public static (GameObject gameObject, int childIndex) PackPlug(CablePlug plug)
 	{
 		if (!plug)
 		{

@@ -12,22 +12,22 @@ public class GameSystem : NetworkBehaviour
 {
 	private class SocketConnections : SyncDictionary<int, uint>
 	{
-		public override void SerializeKey(NetworkWriter writer, int item)
+		protected override void SerializeKey(NetworkWriter writer, int item)
 		{
 			writer.WritePackedInt32(item);
 		}
 
-		public override int DeserializeKey(NetworkReader reader)
+		protected override int DeserializeKey(NetworkReader reader)
 		{
 			return reader.ReadPackedInt32();
 		}
 
-		public override void SerializeItem(NetworkWriter writer, uint item)
+		protected override void SerializeItem(NetworkWriter writer, uint item)
 		{
 			writer.WritePackedUInt32(item);
 		}
 
-		public override uint DeserializeItem(NetworkReader reader)
+		protected override uint DeserializeItem(NetworkReader reader)
 		{
 			return reader.ReadPackedUInt32();
 		}

@@ -6,8 +6,7 @@ using UnityEngine.Experimental.Rendering;
 
 public class LabelData
 {
-	[IsReadOnly]
-	private struct LabelFormat
+	private readonly struct LabelFormat
 	{
 		[CompilerGenerated]
 		private readonly int width__BackingField;
@@ -170,7 +169,7 @@ public class LabelData
 		rendererFormats.Clear();
 		if (loadingIcons.Count == 0)
 		{
-			InitFormat(new LabelFormat(256, 256, GraphicsFormat.RGB_DXT1_SRGB));
+			InitFormat(new LabelFormat(256, 256, GraphicsFormat.RGBA_DXT1_SRGB));
 			return;
 		}
 		foreach (LabelFormat key in loadingIcons.Keys)

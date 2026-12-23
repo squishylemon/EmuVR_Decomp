@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Your EmuVR install: supplies the reference DLLs and the scanner's AutoHotkey runtime. -->
+    <EmuVRDir Condition="'$(EmuVRDir)' == ''">C:\Games\EMUVR</EmuVRDir>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,52 @@
+cemu_libretro||cemu\config\evr.txt|asset
+dolphin_libretro||..\saves\User\GC\EUR\IPL.bin|85e7f7fdeff9fa6ecb52aa0a38cd2eb4
+dolphin_libretro||..\saves\User\GC\JAP\IPL.bin|00cff6ae2938bb37ef355385add3dc16
+dolphin_libretro||..\saves\User\GC\USA\IPL.bin|fae2b558ffc344467170520d62177e5c
+dolphin_libretro||dolphin-emu\Sys\evr.txt|asset
+flycast_libretro||dc\dc_boot.bin|e10c53c2f8b90bab96ead2d368858623
+genesis_plus_gx_libretro|Sega CD / Sega Mega-CD|bios_CD_E.bin|e66fa1dc5820d254611fdcdba0662372
+genesis_plus_gx_libretro|Sega CD / Sega Mega-CD|bios_CD_J.bin|278a9397d192149e84e820ac621a8edd
+genesis_plus_gx_libretro|Sega CD / Sega Mega-CD|bios_CD_U.bin|854b9150240a198070150e4566ae1290
+mame_libretro||mame\crosshair\evr.txt|asset
+mednafen_pce_fast_libretro|PC Engine CD / TurboGrafx-CD|syscard3.pce|38179df8f4ac870017db21ebcbf53114
+mednafen_pce_libretro|PC Engine CD / TurboGrafx-CD|syscard3.pce|38179df8f4ac870017db21ebcbf53114
+mednafen_psx_libretro||scph5500.bin|8dd7d5296a650fac7319bce665a6a53c
+mednafen_psx_libretro||scph5501.bin|490f666e1afb15b7362b406ed1cea246
+mednafen_psx_libretro||scph5502.bin|32736f17079d0b2b7024407c39bd3050
+mednafen_saturn_libretro||sega_101.bin|85ec9ca47d8f6807718151cbcca8b964
+mednafen_saturn_libretro||mpr-17933.bin|3240872c70984b6cbfda1586cab68dbe
+mednafen_supergrafx_libretro|PC Engine CD / TurboGrafx-CD|syscard3.pce|38179df8f4ac870017db21ebcbf53114
+opera_libretro||panafz1.bin|f47264dd47fe30f73ab3c010015c155b
+opera_libretro||panafz10.bin|51f2f43ae2f3508a14d9f56597e2d3ce
+opera_libretro||panafz10-patched.bin|1477bda80dc33731a65468c1f5bcbee9
+opera_libretro||panafz10e-anvil.bin|a48e6746bd7edec0f40cff078f0bb19f
+opera_libretro||panafz10e-anvil-patched.bin|cf11bbb5a16d7af9875cca9de9a15e09
+opera_libretro||goldstar.bin|8639fd5e549bd6238cfee79e3e749114
+opera_libretro||sanyotry.bin|35fa1a1ebaaeea286dc5cd15487c13ea
+opera_libretro||3do_arcade_saot.bin|8970fc987ab89a7f64da9f8a8c4333ff
+pcsx_rearmed_libretro||scph101.bin|6E3735FF4C7DC899EE98981385F6F3D0
+pcsx_rearmed_libretro||scph7001.bin|1e68c231d0896b7eadcad1d7d8e76129
+pcsx_rearmed_libretro||scph5501.bin|490f666e1afb15b7362b406ed1cea246
+pcsx_rearmed_libretro||scph1001.bin|dc2b9bf8da62ec93e868cfd29f0d067d
+pcsx2_libretro|||d5ce2c7d119f563ce04bc04dbc3a323e,a20c97c02210f16678ca3010127caf36,8db2fbbac7413bf3e7154c1e0715e565,8accc3c49ac45f5ae2c5db0adc854633,b107b5710042abe887c0f6175f6e94bb,18bcaadb9ff74ed3add26cdf709fff2e,7200a03d51cacc4c14fcdfdbc4898431,8aa12ce243210128c5074552d3b86251,35461cecaa51712b300b2d6798825048,81f4336c1de607dd0865011c0447052e,d333558cc14561c1fdc334c75d5f37b7,929a14baca1776b00869f983aa6e14d2,cb801b7920a7d536ba07b6534d2433ca,40c11c063b3b9409aa5e4058e984e30c,21038400dc633070a78ad53090c53017
+picodrive_libretro|Sega CD / Sega Mega-CD|bios_CD_E.bin|e66fa1dc5820d254611fdcdba0662372
+picodrive_libretro|Sega CD / Sega Mega-CD|bios_CD_J.bin|278a9397d192149e84e820ac621a8edd
+picodrive_libretro|Sega CD / Sega Mega-CD|bios_CD_U.bin|2efd74e3232ff260e371b99f84024f7f
+ppsspp_libretro||PPSSPP\evr.txt|asset
+puae_libretro||kick33180.A500|85ad74194e87c08904327de1a9443b7a
+puae_libretro||kick34005.A500|82a21c1890cae844b3df741f2762d48d
+puae_libretro||kick37175.A500|dc10d7bdd1b6f450773dfb558477c230
+puae_libretro||kick37350.A600|465646c9b6729f77eea5314d1f057951
+puae_libretro||kick40063.A600|e40a5dfb3d017ba8779faba30cbd1c8e
+puae_libretro||kick39106.A1200|b7cc148386aa631136f510cd29e42fc3
+puae_libretro||kick40068.A1200|646773759326fbac3b2311fd8c8793ee
+puae_libretro||kick39106.A4000|9b8bdd5a3fd32c2a5a6f5b1aefc799a5
+puae_libretro||kick40068.A4000|9bdedde6a4f33555b4a270c8ca53297d
+puae_libretro||kick34005.CDTV|89da1838a24460e4b93f4f0c5d92d48d
+puae_libretro|Commodore Amiga (CD)|kick40060.CD32|5f8924d013dd57a89cf349f4cdedc6b1|f2f241bf094168cfb9e7805dc2856433
+puae_libretro|Commodore Amiga (CD)|kick40060.CD32.ext|bb72565701b1b6faece07d68ea5da639
+supermodel_libretro||supermodel\Config\evr.txt|asset
+swanstation_libretro||scph5500.bin|8dd7d5296a650fac7319bce665a6a53c
+swanstation_libretro||scph5501.bin|490f666e1afb15b7362b406ed1cea246
+swanstation_libretro||scph5502.bin|32736f17079d0b2b7024407c39bd3050
+yabause_libretro||saturn_bios.bin|af5828fdff51384f99b3c4926be27762

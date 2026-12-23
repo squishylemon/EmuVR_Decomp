@@ -16,8 +16,7 @@ public class NetworkManager : Mirror.NetworkManager
 
 	private static readonly Dictionary<Guid, bool> compoundGuids = new Dictionary<Guid, bool>();
 
-	[TupleElementNames(new string[] { "port", "tcp", "name" })]
-	private static Queue<ValueTuple<int, bool, string>> portForwardingQueue = null;
+	private static Queue<(int port, bool tcp, string name)> portForwardingQueue = null;
 
 	public static NetworkManager Instance;
 

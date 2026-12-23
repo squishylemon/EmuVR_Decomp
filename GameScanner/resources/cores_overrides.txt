@@ -1,0 +1,208 @@
+key = no_dpad
+cores = |boom3_libretro|cemu_libretro|dosbox_pure_libretro|supermodel_libretro|wgc_libretro|
+media = |GameCube|Nintendo 3DS|Nintendo 64|Sega Dreamcast|PlayStation 2 (|PSP|Quake|Wii U|
+values = 
+input_player1_analog_dpad_mode = "0"
+##########
+key = no_shader
+cores = |cemu_libretro|dolphin_libretro|dosbox_core_libretro|dosbox_pure_libretro|dosbox_svn_libretro|fake08_libretro|fbalpha_libretro|fbneo_libretro|ffmpeg_libretro|imageviewer_libretro|mame2003_plus_libretro|mame_libretro|pcsx2_libretro|qemu_libretro|retro8_libretro|wgc_libretro|
+media = |Arcade|Commodore Amiga|Doom|DOS |Game Boy / Game Boy Color|Game Boy Advance|GameCube|Macintosh II|NEC |Nintendo 3DS|Nintendo DS|PlayStation 2 (|PSP|Quake|RPG Maker|ScummVM|Sega Dreamcast|Sharp |Vectrex|Virtual Boy|Wii|Wii U|WonderSwan / WonderSwan Color|
+values = 
+video_shader = "shaders\shaders_glsl\stock.glslp"
+##########
+key = aspect_4_3
+media = |Music (|
+values = 
+aspect_ratio_index = "0"
+##########
+key = aspect_core_provided
+cores = |ffmpeg_libretro|
+values = 
+aspect_ratio_index = "22"
+##########
+key = no_media
+cores = |fake08_libretro|retro8_libretro|
+values = 
+builtin_imageviewer_enable = "false"
+builtin_mediaplayer_enable = "false"
+##########
+key = vsync
+cores = |ppsspp_libretro|wgc_libretro|
+values = 
+video_vsync = "true"
+##########
+key = video_threaded_off
+cores = |wgc_libretro|
+values = 
+video_threaded = "false"
+##########
+key = vrr
+cores = |fake08_libretro|kronos_libretro|
+values = 
+vrr_runloop_enable = "true"
+##########
+key = no_sram
+cores = |supermodel_libretro|
+values = 
+autosave_interval = "0"
+##########
+key = n64
+cores = |mupen64plus_next_libretro|parallel_n64_libretro|
+values = 
+input_libretro_device_p1 = "5"
+input_libretro_device_p2 = "5"
+input_libretro_device_p3 = "5"
+input_libretro_device_p4 = "5"
+video_driver = "gl"
+##########
+key = _netplay_n64
+cores = |mupen64plus_next_libretro|parallel_n64_libretro|
+values = 
+parallel-n64-cpucore = "pure_interpreter"
+mupen64plus-cpucore = "pure_interpreter"
+##########
+key = _netplay_melonds
+cores = |melonds_libretro|
+values = 
+melonds_jit_enable = "disabled"
+##########
+key = _opt_neogeo
+media = |Neo Geo (Cartridge)|
+values = 
+fbneo-neogeo-mode = "AES_EUR"
+##########
+key = dolphin
+cores = |dolphin_libretro|
+values = 
+input_libretro_device_p2 = "0"
+input_libretro_device_p3 = "0"
+input_libretro_device_p4 = "0"
+##########
+key = gamecube_controller
+media = |GameCube|
+values = 
+# GameCube Controller
+input_remap_override = "true"
+input_player1_btn_a = "9"
+input_player1_btn_b = "8"
+input_player1_btn_x = "1"
+input_player1_btn_y = "0"
+input_player1_btn_l3 = "-1"
+input_player1_btn_r3 = "-1"
+##########
+key = fuse
+cores = |fuse_libretro|
+values = 
+input_libretro_device_p1 = "513"
+##########
+key = fmsx
+cores = |fmsx_libretro|
+values = 
+input_libretro_device_p1 = "257"
+##########
+key = qemu
+cores = |qemu_libretro|
+values = 
+video_scale = "1.1"
+##########
+key = vectrex
+cores = |vecx_libretro|
+values = 
+video_scale = "2"
+video_smooth = "true"
+##########
+key = zapper
+values = 
+input_player2_gun_aux_c_btn = "h0up"
+netplay_check_frames = "10"
+vrr_runloop_enable = "true"
+##########
+key = zapper_vs
+values = 
+input_player1_gun_aux_c_btn = "h0up"
+input_player1_r2 = "rshift"
+input_player1_r2_btn = "7"
+netplay_check_frames = "10"
+vrr_runloop_enable = "true"
+##########
+key = lightgun_mame
+values = 
+input_player1_a = "z"
+input_player1_b = "nul"
+input_player1_x = "a"
+input_player1_y = "x"
+input_player1_a_btn = "2"
+input_player1_b_btn = "99"
+input_player1_x_btn = "3"
+input_player1_y_btn = "1"
+input_player1_gun_aux_a = "nul"
+input_player1_gun_aux_b = "nul"
+input_player1_gun_aux_c = "nul"
+input_player1_gun_aux_a_btn = "99"
+input_player1_gun_aux_b_btn = "99"
+input_player1_gun_aux_c_btn = "99"
+##########
+key = lightgun_aux
+values = 
+input_player1_a = "nul"
+input_player1_b = "nul"
+input_player1_x = "nul"
+input_player1_y = "nul"
+input_player1_a_btn = "99"
+input_player1_b_btn = "99"
+input_player1_x_btn = "99"
+input_player1_y_btn = "99"
+##########
+key = lightgun_p2
+values = 
+input_player1_joypad_index = "1"
+input_player1_gun_aux_a = "nul"
+input_player1_gun_aux_a_btn = "nul"
+input_player1_gun_aux_b = "nul"
+input_player1_gun_aux_b_btn = "nul"
+input_player1_gun_aux_c = "nul"
+input_player1_gun_aux_c_btn = "nul"
+input_player1_gun_dpad_down = "nul"
+input_player1_gun_dpad_down_btn = "nul"
+input_player1_gun_dpad_left = "nul"
+input_player1_gun_dpad_left_btn = "nul"
+input_player1_gun_dpad_right = "nul"
+input_player1_gun_dpad_right_btn = "nul"
+input_player1_gun_dpad_up = "nul"
+input_player1_gun_dpad_up_btn = "nul"
+input_player1_gun_offscreen_shot = "nul"
+input_player1_gun_offscreen_shot_btn = "nul"
+input_player1_gun_select = "nul"
+input_player1_gun_select_btn = "nul"
+input_player1_gun_start = "nul"
+input_player1_gun_start_btn = "nul"
+input_player1_gun_trigger = "nul"
+input_player1_gun_trigger_btn = "nul"
+input_player1_gun_trigger_mbtn = "nul"
+input_player2_joypad_index = "0"
+input_player2_gun_aux_a = "z"
+input_player2_gun_aux_a_btn = "2"
+input_player2_gun_aux_b = "x"
+input_player2_gun_aux_b_btn = "1"
+input_player2_gun_aux_c = "a"
+input_player2_gun_aux_c_btn = "3"
+input_player2_gun_dpad_down = "down"
+input_player2_gun_dpad_down_btn = "h0down"
+input_player2_gun_dpad_left = "left"
+input_player2_gun_dpad_left_btn = "h0left"
+input_player2_gun_dpad_right = "right"
+input_player2_gun_dpad_right_btn = "h0right"
+input_player2_gun_dpad_up = "up"
+input_player2_gun_dpad_up_btn = "h0up"
+input_player2_gun_offscreen_shot = "nul"
+input_player2_gun_offscreen_shot_btn = "nul"
+input_player2_gun_select = "rshift"
+input_player2_gun_select_btn = "7"
+input_player2_gun_start = "enter"
+input_player2_gun_start_btn = "6"
+input_player2_gun_trigger = "nul"
+input_player2_gun_trigger_btn = "nul"
+input_player2_gun_trigger_mbtn = "1"
+netplay_request_device_p2 = "true"
+all_users_control_menu = "true"
+##########

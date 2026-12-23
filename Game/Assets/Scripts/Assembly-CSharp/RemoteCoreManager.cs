@@ -12,22 +12,22 @@ public class RemoteCoreManager : NetworkBehaviour
 {
 	public class SyncDictionaryString : SyncDictionary<string, string>
 	{
-		public override void SerializeKey(NetworkWriter writer, string item)
+		protected override void SerializeKey(NetworkWriter writer, string item)
 		{
 			writer.WriteString(item);
 		}
 
-		public override string DeserializeKey(NetworkReader reader)
+		protected override string DeserializeKey(NetworkReader reader)
 		{
 			return reader.ReadString();
 		}
 
-		public override void SerializeItem(NetworkWriter writer, string item)
+		protected override void SerializeItem(NetworkWriter writer, string item)
 		{
 			writer.WriteString(item);
 		}
 
-		public override string DeserializeItem(NetworkReader reader)
+		protected override string DeserializeItem(NetworkReader reader)
 		{
 			return reader.ReadString();
 		}

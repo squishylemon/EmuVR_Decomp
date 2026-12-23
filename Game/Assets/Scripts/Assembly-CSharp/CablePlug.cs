@@ -576,8 +576,7 @@ public class CablePlug : MonoBehaviour
 		}
 	}
 
-	[return: TupleElementNames(new string[] { "plug", "otherPlug" })]
-	public static ValueTuple<CablePlug, CablePlug> MatchPlugs(CablePlug[] plugs, CablePlug[] otherPlugs)
+	public static (CablePlug plug, CablePlug otherPlug) MatchPlugs(CablePlug[] plugs, CablePlug[] otherPlugs)
 	{
 		if (plugs != null && otherPlugs != null)
 		{

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles the decompiled scripts that live in the Unity project (..\Game). -->
+  <PropertyGroup>
+    <TargetFramework>net471</TargetFramework>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <RootNamespace />
+    <LangVersion>7.3</LangVersion>
+    <!-- CS0649/CS0169: fields that Unity fills in from scenes and prefabs. -->
+    <NoWarn>$(NoWarn);CS0649;CS0169</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>portable</DebugType>
+    <ManagedDir>$(EmuVRDir)\EmuVR_Data\Managed</ManagedDir>
+    <ScriptsDir>..\Game\Assets\Scripts\Assembly-CSharp</ScriptsDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(ScriptsDir)\**\*.cs" LinkBase="Scripts" />
+    <Reference Include="$(ManagedDir)\*.dll"
+               Exclude="$(ManagedDir)\Assembly-CSharp.dll;$(ManagedDir)\UnityEngine.Networking.dll;$(ManagedDir)\libSkiaSharp.dll;$(ManagedDir)\mscorlib.dll;$(ManagedDir)\netstandard.dll;$(ManagedDir)\Microsoft.CSharp.dll;$(ManagedDir)\Mono.Security.dll;$(ManagedDir)\System*.dll"
+               Private="false" />
+    <Reference Include="$(ManagedDir)\System.Memory.dll;$(ManagedDir)\System.Buffers.dll;$(ManagedDir)\System.Runtime.CompilerServices.Unsafe.dll" Private="false" />
+    <Reference Include="Microsoft.CSharp;System.IO.Compression;System.IO.Compression.FileSystem;System.Net.Http;System.Drawing" />
+  </ItemGroup>
+</Project>

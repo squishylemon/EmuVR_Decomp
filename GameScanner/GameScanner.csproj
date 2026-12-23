@@ -1,0 +1,22 @@
+<!-- The scanner is AutoHotkey, not .NET. This project shows its files in Visual Studio and
+     builds "Game Scanner.exe" through build\Build-Scanner.ps1. -->
+<Project>
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+  <PropertyGroup>
+    <TargetFramework>net471</TargetFramework>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ScannerExe>$(MSBuildProjectDirectory)\bin\$(Configuration)\Game Scanner.exe</ScannerExe>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="GameScanner.ahk" />
+    <None Include="resources\**\*" />
+    <None Include="build\**\*" />
+  </ItemGroup>
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+  <Target Name="Build">
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\build\Build-Scanner.ps1&quot; -BaseExe &quot;$(EmuVRDir)\Game Scanner\Game Scanner.exe&quot; -Script &quot;$(MSBuildProjectDirectory)\GameScanner.ahk&quot; -ResourceDir &quot;$(MSBuildProjectDirectory)\resources&quot; -Output &quot;$(ScannerExe)&quot;" />
+  </Target>
+  <Target Name="Clean"><Delete Files="$(ScannerExe)" /></Target>
+  <Target Name="Rebuild" DependsOnTargets="Clean;Build" />
+</Project>

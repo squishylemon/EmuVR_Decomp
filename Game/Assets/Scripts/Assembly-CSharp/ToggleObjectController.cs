@@ -17,22 +17,22 @@ public class ToggleObjectController : NetworkBehaviour
 
 	private class TagStates : SyncDictionary<string, bool>
 	{
-		public override void SerializeKey(NetworkWriter writer, string item)
+		protected override void SerializeKey(NetworkWriter writer, string item)
 		{
 			writer.WriteString(item);
 		}
 
-		public override string DeserializeKey(NetworkReader reader)
+		protected override string DeserializeKey(NetworkReader reader)
 		{
 			return reader.ReadString();
 		}
 
-		public override void SerializeItem(NetworkWriter writer, bool item)
+		protected override void SerializeItem(NetworkWriter writer, bool item)
 		{
 			writer.WriteBoolean(item);
 		}
 
-		public override bool DeserializeItem(NetworkReader reader)
+		protected override bool DeserializeItem(NetworkReader reader)
 		{
 			return reader.ReadBoolean();
 		}

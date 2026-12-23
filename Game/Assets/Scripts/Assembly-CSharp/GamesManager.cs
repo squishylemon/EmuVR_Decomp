@@ -47,12 +47,12 @@ public class GamesManager : NetworkBehaviour
 		{
 		}
 
-		public override void SerializeItem(NetworkWriter writer, NetworkGame item)
+		protected override void SerializeItem(NetworkWriter writer, NetworkGame item)
 		{
 			GeneratedNetworkCode._WriteNetworkGame_GamesManager(writer, item);
 		}
 
-		public override NetworkGame DeserializeItem(NetworkReader reader)
+		protected override NetworkGame DeserializeItem(NetworkReader reader)
 		{
 			return GeneratedNetworkCode._ReadNetworkGame_GamesManager(reader);
 		}
@@ -61,22 +61,22 @@ public class GamesManager : NetworkBehaviour
 	[Serializable]
 	public class NetworkCoreOverrides : SyncDictionary<string, string>
 	{
-		public override void SerializeKey(NetworkWriter writer, string item)
+		protected override void SerializeKey(NetworkWriter writer, string item)
 		{
 			writer.WriteString(item);
 		}
 
-		public override string DeserializeKey(NetworkReader reader)
+		protected override string DeserializeKey(NetworkReader reader)
 		{
 			return reader.ReadString();
 		}
 
-		public override void SerializeItem(NetworkWriter writer, string item)
+		protected override void SerializeItem(NetworkWriter writer, string item)
 		{
 			writer.WriteString(item);
 		}
 
-		public override string DeserializeItem(NetworkReader reader)
+		protected override string DeserializeItem(NetworkReader reader)
 		{
 			return reader.ReadString();
 		}
@@ -148,8 +148,7 @@ public class GamesManager : NetworkBehaviour
 
 	private static string labelLastSystemFolder;
 
-	[TupleElementNames(new string[] { "path", "filename" })]
-	private static Dictionary<string, List<ValueTuple<string, string>>> foundLabels;
+	private static Dictionary<string, List<(string path, string filename)>> foundLabels;
 
 	private static Dictionary<string, string> cleanFilenames;
 
