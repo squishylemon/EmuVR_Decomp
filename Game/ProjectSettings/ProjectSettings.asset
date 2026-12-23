@@ -661,6 +661,7 @@ PlayerSettings:
   il2cppLTOMode: {}
   il2cppStacktraceInformation: {}
   managedStrippingLevel:
+    Standalone: 0
     Android: 1
     EmbeddedLinux: 1
     GameCoreScarlett: 1

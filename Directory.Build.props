@@ -1,6 +1,8 @@
 <Project>
   <PropertyGroup>
-    <!-- Your EmuVR install: supplies the reference DLLs and the scanner's AutoHotkey runtime. -->
+    <!-- Your EmuVR install: supplies the scanner's AutoHotkey runtime. -->
     <EmuVRDir Condition="'$(EmuVRDir)' == ''">C:\Games\EMUVR</EmuVRDir>
+    <!-- Unity editor that supplies the reference DLLs for the game scripts. -->
+    <UnityEditorDir Condition="'$(UnityEditorDir)' == ''">C:\Program Files\Unity\Hub\Editor\6000.6.8f1\Editor</UnityEditorDir>
   </PropertyGroup>
 </Project>

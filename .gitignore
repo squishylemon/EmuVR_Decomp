@@ -14,3 +14,8 @@ obj/
 /Game/UserSettings/
 /Game/*.csproj
 /Game/*.sln
+# Written by the game when it runs from the editor
+/Game/Saved Data/
+/Game/Games/
+/Game/Custom/
+/Game/RetroArch/

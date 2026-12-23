@@ -13,15 +13,25 @@
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DebugType>portable</DebugType>
-    <ManagedDir>$(EmuVRDir)\EmuVR_Data\Managed</ManagedDir>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <NoCompilerStandardLib>true</NoCompilerStandardLib>
+    <FrameworkPathOverride>$(UnityEditorDir)\Data\UnityReferenceAssemblies\unity-4.8-api</FrameworkPathOverride>
+    <UnityManagedDir>$(UnityEditorDir)\Data\Managed\UnityEngine</UnityManagedDir>
+    <PluginsDir>..\Game\Assets\Plugins</PluginsDir>
+    <PackageDir>..\Game\Library\ScriptAssemblies</PackageDir>
     <ScriptsDir>..\Game\Assets\Scripts\Assembly-CSharp</ScriptsDir>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="$(ScriptsDir)\**\*.cs" LinkBase="Scripts" />
-    <Reference Include="$(ManagedDir)\*.dll"
-               Exclude="$(ManagedDir)\Assembly-CSharp.dll;$(ManagedDir)\UnityEngine.Networking.dll;$(ManagedDir)\libSkiaSharp.dll;$(ManagedDir)\mscorlib.dll;$(ManagedDir)\netstandard.dll;$(ManagedDir)\Microsoft.CSharp.dll;$(ManagedDir)\Mono.Security.dll;$(ManagedDir)\System*.dll"
-               Private="false" />
-    <Reference Include="$(ManagedDir)\System.Memory.dll;$(ManagedDir)\System.Buffers.dll;$(ManagedDir)\System.Runtime.CompilerServices.Unsafe.dll" Private="false" />
-    <Reference Include="Microsoft.CSharp;System.IO.Compression;System.IO.Compression.FileSystem;System.Net.Http;System.Drawing" />
+    <Reference Include="$(FrameworkPathOverride)\mscorlib.dll;$(FrameworkPathOverride)\System.dll;$(FrameworkPathOverride)\System.Core.dll;$(FrameworkPathOverride)\System.Xml.dll;$(FrameworkPathOverride)\System.Xml.Linq.dll;$(FrameworkPathOverride)\System.Drawing.dll;$(FrameworkPathOverride)\System.Net.Http.dll;$(FrameworkPathOverride)\System.Numerics.dll;$(FrameworkPathOverride)\System.IO.Compression.dll;$(FrameworkPathOverride)\System.IO.Compression.FileSystem.dll;$(FrameworkPathOverride)\System.Runtime.Serialization.dll;$(FrameworkPathOverride)\Microsoft.CSharp.dll;$(FrameworkPathOverride)\Facades\*.dll" Private="false" />
+    <Reference Include="$(UnityManagedDir)\UnityEngine*.dll" Private="false" />
+    <Reference Include="$(PluginsDir)\*.dll" Private="false" />
+    <!-- Unity compiles its packages here the first time the project is opened. -->
+    <Reference Include="$(PackageDir)\UnityEngine.UI.dll;$(PackageDir)\Unity.TextMeshPro.dll;$(PackageDir)\Unity.Postprocessing.Runtime.dll" Private="false" />
   </ItemGroup>
+  <Target Name="CheckUnity" BeforeTargets="ResolveAssemblyReferences;CoreCompile">
+    <Error Condition="!Exists('$(UnityManagedDir)')" Text="Unity not found at $(UnityEditorDir). Set UnityEditorDir in Directory.Build.props." />
+    <Error Condition="!Exists('$(PackageDir)\UnityEngine.UI.dll')" Text="Open the Game folder once in Unity, then build again." />
+  </Target>
 </Project>

@@ -198,7 +198,7 @@ public class PropManager : MonoBehaviour
 			}
 		}
 		thumbnail404 = Resources.Load<Texture2D>("Textures/Inventory/Thumbnail_404");
-		Assembly assembly = Assembly.LoadFile(Application.dataPath + "/Managed/LegacyModules.dll");
+		Assembly assembly = Assembly.LoadFile(Path.GetFullPath(Path.Combine(Application.streamingAssetsPath, "LegacyModules.dll")));
 		legacyModuleTypes = new Dictionary<string, Type>
 		{
 			{

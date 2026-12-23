@@ -1,6 +1,9 @@
-Shader "Instancing/Standard" {
-	Properties {
-		_Color ("Color", Vector) = (1,1,1,1)
+// Unity's Standard shader source ("MetallicSetup") with the passes and keywords of the original build.
+Shader "Instancing/Standard"
+{
+	Properties
+	{
+		_Color ("Color", Color) = (1,1,1,1)
 		_MainTex ("Albedo", 2D) = "white" {}
 		_Cutoff ("Alpha Cutoff", Range(0, 1)) = 0.5
 		_Glossiness ("Smoothness", Range(0, 1)) = 0.5
@@ -16,7 +19,7 @@ Shader "Instancing/Standard" {
 		_ParallaxMap ("Height Map", 2D) = "black" {}
 		_OcclusionStrength ("Strength", Range(0, 1)) = 1
 		_OcclusionMap ("Occlusion", 2D) = "white" {}
-		_EmissionColor ("Color", Vector) = (0,0,0,1)
+		_EmissionColor ("Color", Color) = (0,0,0,1)
 		_EmissionMap ("Emission", 2D) = "white" {}
 		_DetailMask ("Detail Mask", 2D) = "white" {}
 		_DetailAlbedoMap ("Detail Albedo x2", 2D) = "grey" {}
@@ -28,58 +31,49 @@ Shader "Instancing/Standard" {
 		[HideInInspector] _DstBlend ("__dst", Float) = 0
 		[HideInInspector] _ZWrite ("__zw", Float) = 1
 	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType"="Opaque" }
-		LOD 200
-
+	CGINCLUDE
+		#define UNITY_SETUP_BRDF_INPUT MetallicSetup
+	ENDCG
+	SubShader
+	{
+		Tags { "RenderType"="Opaque" "PerformanceChecks"="False" }
+		LOD 300
 		Pass
 		{
-			HLSLPROGRAM
-			#pragma vertex vert
-			#pragma fragment frag
-
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
-			float4 _MainTex_ST;
-
-			struct Vertex_Stage_Input
-			{
-				float4 pos : POSITION;
-				float2 uv : TEXCOORD0;
-			};
-
-			struct Vertex_Stage_Output
-			{
-				float2 uv : TEXCOORD0;
-				float4 pos : SV_POSITION;
-			};
-
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
-			{
-				Vertex_Stage_Output output;
-				output.uv = (input.uv.xy * _MainTex_ST.xy) + _MainTex_ST.zw;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
-			}
-
-			Texture2D<float4> _MainTex;
-			SamplerState sampler_MainTex;
-			float4 _Color;
-
-			struct Fragment_Stage_Input
-			{
-				float2 uv : TEXCOORD0;
-			};
-
-			float4 frag(Fragment_Stage_Input input) : SV_TARGET
-			{
-				return _MainTex.Sample(sampler_MainTex, input.uv.xy) * _Color;
-			}
-
-			ENDHLSL
+			Name "ShadowCaster"
+			Tags { "LightMode"="ShadowCaster" }
+			ZWrite On
+			ZTest LEqual
+			CGPROGRAM
+			#pragma target 3.0
+			#pragma multi_compile _ _ALPHATEST_ON
+			#pragma multi_compile_shadowcaster
+			#pragma multi_compile_instancing
+			#pragma vertex vertShadowCaster
+			#pragma fragment fragShadowCaster
+			#include "UnityStandardShadow.cginc"
+			ENDCG
+		}
+		Pass
+		{
+			Name "DEFERRED"
+			Tags { "LightMode"="Deferred" }
+			CGPROGRAM
+			#pragma target 3.0
+			#pragma exclude_renderers nomrt
+			#pragma multi_compile _ _NORMALMAP
+			#pragma multi_compile _ _ALPHATEST_ON
+			#pragma multi_compile _ _METALLICGLOSSMAP
+			#pragma multi_compile _ _DETAIL_MULX2
+			#pragma multi_compile _ _PARALLAXMAP
+			#pragma multi_compile_prepassfinal
+			#pragma skip_variants LIGHTMAP_ON DIRLIGHTMAP_COMBINED DYNAMICLIGHTMAP_ON SHADOWS_SHADOWMASK
+			#pragma multi_compile_instancing
+			#pragma vertex vertDeferred
+			#pragma fragment fragDeferred
+			#include "UnityStandardCore.cginc"
+			ENDCG
 		}
 	}
 	Fallback "VertexLit"
-	//CustomEditor "StandardShaderGUI"
 }

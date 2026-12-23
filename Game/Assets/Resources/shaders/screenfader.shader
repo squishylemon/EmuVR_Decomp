@@ -1,43 +1,49 @@
-Shader "EmuVR/Screen Fader" {
-	Properties {
+// Reconstructed from the original D3D11 bytecode in the Unity 2018 build of the game.
+Shader "EmuVR/Screen Fader"
+{
+	Properties
+	{
 	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType" = "Opaque" }
-		LOD 200
-
+	SubShader
+	{
 		Pass
 		{
-			HLSLPROGRAM
+			Blend SrcAlpha OneMinusSrcAlpha
+			ZTest Always
+			ZWrite Off
+			Cull Off
+			CGPROGRAM
 			#pragma vertex vert
 			#pragma fragment frag
+			#pragma target 4.0
+			#pragma only_renderers d3d11
 
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
+			float4 _Color;
 
-			struct Vertex_Stage_Input
+			struct appdata
 			{
-				float4 pos : POSITION;
+				float4 POSITION0 : POSITION0;
 			};
-
-			struct Vertex_Stage_Output
+			struct v2f
 			{
-				float4 pos : SV_POSITION;
+				float4 SV_POSITION : SV_POSITION;
 			};
-
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
+			v2f vert(appdata i)
 			{
-				Vertex_Stage_Output output;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
+					float4 v0 = i.POSITION0;
+					float4 o0 = 0;
+					o0.xyzw = v0.xyzw;
+					v2f o;
+					o.SV_POSITION = o0.xyzw;
+					return o;
 			}
 
-			float4 frag(Vertex_Stage_Output input) : SV_TARGET
+			void frag(v2f i, out float4 o0 : SV_Target0)
 			{
-				return float4(1.0, 1.0, 1.0, 1.0); // RGBA
+					o0 = 0;
+					o0.xyzw = _Color.xyzw;
 			}
-
-			ENDHLSL
+			ENDCG
 		}
 	}
 }
