@@ -12,16 +12,28 @@ using UnityEngine;
 /// Command line: Unity.exe -projectPath Game -executeMethod EmuVRSmokeTest.RunAndExit (not in batch mode: the game needs a rendered view).
 /// </summary>
 [InitializeOnLoad]
-public static class EmuVRSmokeTest
+public static partial class EmuVRSmokeTest
 {
 	private const string ActiveKey = "EmuVRSmokeTest.Active";
 
 	private const string ExitKey = "EmuVRSmokeTest.Exit";
 
-	private const string OutputDir = "Logs/SmokeTest";
+	private const string ResultKey = "EmuVRSmokeTest.Result";
+
+	private const string VRKey = "EmuVRSmokeTest.VR";
+
+	private static string OutputDir => SessionState.GetBool(VRKey, false) ? "Logs/SmokeTestVR" : "Logs/SmokeTest";
+
+	private static Session session;
 
 	static EmuVRSmokeTest()
 	{
+		// Starts listening before the first scene wakes up, so start-up errors count too.
+		if (EditorApplication.isPlayingOrWillChangePlaymode && SessionState.GetBool(ActiveKey, false))
+		{
+			session = new Session();
+			Application.logMessageReceived += session.OnLog;
+		}
 		EditorApplication.playModeStateChanged += OnPlayModeChanged;
 	}
 
@@ -30,6 +42,12 @@ public static class EmuVRSmokeTest
 
 	[MenuItem("EmuVR/Run Smoke Test")]
 	public static void Run()
+	{
+		SessionState.SetBool(VRKey, false);
+		StartTest();
+	}
+
+	private static void StartTest()
 	{
 		if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
 		{
@@ -54,13 +72,24 @@ public static class EmuVRSmokeTest
 			SessionState.EraseBool(ActiveKey);
 			GameObject runner = new GameObject("Smoke Test");
 			UnityEngine.Object.DontDestroyOnLoad(runner);
-			runner.AddComponent<CoroutineHost>().StartCoroutine(new Session().Play());
+			runner.AddComponent<CoroutineHost>().StartCoroutine(SessionState.GetBool(VRKey, false) ? session.PlayVR() : session.Play());
+		}
+		else if (change == PlayModeStateChange.EnteredEditMode && SessionState.GetBool(VRKey, false))
+		{
+			SessionState.EraseBool(VRKey);
+			SetMockHeadset(false);
+		}
+		if (change == PlayModeStateChange.EnteredEditMode && SessionState.GetInt(ResultKey, -1) >= 0)
+		{
+			int result = SessionState.GetInt(ResultKey, 1);
+			SessionState.EraseInt(ResultKey);
+			EditorApplication.Exit(result);
 		}
 	}
 
 	private sealed class CoroutineHost : MonoBehaviour { }
 
-	private sealed class Session
+	private sealed partial class Session
 	{
 		private readonly List<string> report = new List<string>();
 
@@ -70,7 +99,6 @@ public static class EmuVRSmokeTest
 
 		public IEnumerator Play()
 		{
-			Application.logMessageReceived += OnLog;
 			float start = Time.realtimeSinceStartup;
 			while (!LevelManager.IsInitedOnce && Time.realtimeSinceStartup < start + 60f)
 			{
@@ -237,7 +265,7 @@ public static class EmuVRSmokeTest
 			}
 		}
 
-		private void OnLog(string message, string stack, LogType type)
+		public void OnLog(string message, string stack, LogType type)
 		{
 			// Unity's own Search window can throw while it indexes; that is not the game.
 			if (type == LogType.Log || type == LogType.Warning || (message + stack).Contains("UnityEditor.Search."))
@@ -263,12 +291,9 @@ public static class EmuVRSmokeTest
 			if (SessionState.GetBool(ExitKey, false))
 			{
 				SessionState.EraseBool(ExitKey);
-				EditorApplication.Exit(failed ? 1 : 0);
+				SessionState.SetInt(ResultKey, failed ? 1 : 0);
 			}
-			else
-			{
-				EditorApplication.ExitPlaymode();
-			}
+			EditorApplication.ExitPlaymode();
 		}
 	}
 }

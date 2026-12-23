@@ -32,6 +32,19 @@ The game looks for `RetroArch`, `Games`, `Custom` and `Saved Data` in its workin
 `Game/Build/` for the player. To play games, copy `RetroArch`, `Games` and `Custom` there from an EmuVR install.
 Git ignores these copies.
 
+## VR
+
+The game starts in VR when an OpenXR runtime (SteamVR, Meta Quest Link and others) has a headset ready, and in desktop
+mode otherwise. Start `EmuVR.exe -vrmode none` to force desktop mode. Set the runtime you want as the active OpenXR
+runtime in its own settings.
+
+- **Controllers:** Oculus/Meta Touch, Valve Index, HTC Vive, Windows Mixed Reality and HP Reverb G2.
+- **Tested only on Unity's mock headset**, not on a real one. The position and angle of the hands are the least certain
+  part: OpenXR measures them from a different point than OpenVR did. Adjust them in `OpenXRDevice.GetGripOffset`.
+- **Each eye renders in its own pass**, because the reconstructed shaders have no single-pass variants. This costs more
+  performance than the original game.
+- **Check it without a headset:** menu **EmuVR > Run VR Smoke Test (Mock Headset)**. Results are in `Game/Logs/SmokeTestVR`.
+
 ## Building the Visual Studio solution
 
 `EmuVR` compiles against Unity 6, so open `Game/` in Unity once first. `GameScanner` needs an EmuVR install for its
@@ -41,8 +54,8 @@ Builds only write to `bin/`. They never change the EmuVR install.
 
 ## What changed for Unity 6
 
-- **VR does not work, only desktop mode.** Unity removed the built-in OpenVR and Oculus support that the game uses.
-  Bringing VR back needs an XR plugin and changes to `PlayerVRSetup` and the input code.
+- **VR runs through OpenXR**, because Unity removed the built-in OpenVR and Oculus support that the game used.
+  `OpenXRDevice.cs` feeds the headset, controllers and vibration to the game's original SteamVR rig and input code.
 - **Shaders** are reconstructed from the original compiled shaders, without the VR (stereo), instancing and lightmap variants.
   Three `Instancing/*` shaders are rewritten from Unity's Standard shader, and TextMesh Pro uses Unity's own shaders.
 - **TextMesh Pro and Post Processing** now come from Unity packages instead of the bundled DLLs.

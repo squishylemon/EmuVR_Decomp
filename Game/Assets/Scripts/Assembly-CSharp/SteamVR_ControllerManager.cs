@@ -1,5 +1,4 @@
 using UnityEngine;
-using Valve.VR;
 
 public class SteamVR_ControllerManager : MonoBehaviour
 {
@@ -22,10 +21,6 @@ public class SteamVR_ControllerManager : MonoBehaviour
 	private uint rightIndex = uint.MaxValue;
 
 	private SteamVR_Events.Action inputFocusAction;
-
-	private SteamVR_Events.Action deviceConnectedAction;
-
-	private SteamVR_Events.Action trackedDeviceRoleChangedAction;
 
 	private static string hiddenPrefix = "hidden (";
 
@@ -71,8 +66,6 @@ public class SteamVR_ControllerManager : MonoBehaviour
 	private SteamVR_ControllerManager()
 	{
 		inputFocusAction = SteamVR_Events.InputFocusAction(OnInputFocus);
-		deviceConnectedAction = SteamVR_Events.DeviceConnectedAction(OnDeviceConnected);
-		trackedDeviceRoleChangedAction = SteamVR_Events.SystemAction(EVREventType.VREvent_TrackedDeviceRoleChanged, OnTrackedDeviceRoleChanged);
 	}
 
 	private void OnEnable()
@@ -87,23 +80,12 @@ public class SteamVR_ControllerManager : MonoBehaviour
 			indices[i] = uint.MaxValue;
 		}
 		Refresh();
-		for (int j = 0; j < SteamVR.connected.Length; j++)
-		{
-			if (SteamVR.connected[j])
-			{
-				OnDeviceConnected(j, true);
-			}
-		}
 		inputFocusAction.enabled = true;
-		deviceConnectedAction.enabled = true;
-		trackedDeviceRoleChangedAction.enabled = true;
 	}
 
 	private void OnDisable()
 	{
 		inputFocusAction.enabled = false;
-		deviceConnectedAction.enabled = false;
-		trackedDeviceRoleChangedAction.enabled = false;
 	}
 
 	private void OnInputFocus(bool hasFocus)
@@ -190,29 +172,16 @@ public class SteamVR_ControllerManager : MonoBehaviour
 		}
 	}
 
-	private void OnTrackedDeviceRoleChanged(VREvent_t vrEvent)
+	private void Update()
 	{
-		Refresh();
-	}
-
-	private void OnDeviceConnected(int index, bool connected)
-	{
-		bool flag = this.connected[index];
-		this.connected[index] = false;
-		if (connected)
+		bool changed = false;
+		for (int i = OpenXRDevice.LEFT_INDEX; i <= OpenXRDevice.RIGHT_INDEX; i++)
 		{
-			CVRSystem system = OpenVR.System;
-			if (system != null)
-			{
-				ETrackedDeviceClass trackedDeviceClass = system.GetTrackedDeviceClass((uint)index);
-				if (trackedDeviceClass == ETrackedDeviceClass.Controller || trackedDeviceClass == ETrackedDeviceClass.GenericTracker)
-				{
-					this.connected[index] = true;
-					flag = !flag;
-				}
-			}
+			bool isConnected = OpenXRDevice.IsConnected(i);
+			changed |= connected[i] != isConnected;
+			connected[i] = isConnected;
 		}
-		if (flag)
+		if (changed)
 		{
 			Refresh();
 		}
@@ -221,12 +190,8 @@ public class SteamVR_ControllerManager : MonoBehaviour
 	public void Refresh()
 	{
 		int num = 0;
-		CVRSystem system = OpenVR.System;
-		if (system != null)
-		{
-			leftIndex = system.GetTrackedDeviceIndexForControllerRole(ETrackedControllerRole.LeftHand);
-			rightIndex = system.GetTrackedDeviceIndexForControllerRole(ETrackedControllerRole.RightHand);
-		}
+		leftIndex = OpenXRDevice.LEFT_INDEX;
+		rightIndex = OpenXRDevice.RIGHT_INDEX;
 		if (leftIndex == uint.MaxValue && rightIndex == uint.MaxValue)
 		{
 			for (uint num2 = 0u; num2 < connected.Length; num2++)

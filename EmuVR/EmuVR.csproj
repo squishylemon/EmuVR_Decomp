@@ -28,7 +28,7 @@
     <Reference Include="$(UnityManagedDir)\UnityEngine*.dll" Private="false" />
     <Reference Include="$(PluginsDir)\*.dll" Private="false" />
     <!-- Unity compiles its packages here the first time the project is opened. -->
-    <Reference Include="$(PackageDir)\UnityEngine.UI.dll;$(PackageDir)\Unity.TextMeshPro.dll;$(PackageDir)\Unity.Postprocessing.Runtime.dll" Private="false" />
+    <Reference Include="$(PackageDir)\UnityEngine.UI.dll;$(PackageDir)\Unity.TextMeshPro.dll;$(PackageDir)\Unity.Postprocessing.Runtime.dll;$(PackageDir)\Unity.XR.Management.dll;$(PackageDir)\Unity.XR.OpenXR.dll;$(PackageDir)\UnityEngine.SpatialTracking.dll" Private="false" />
   </ItemGroup>
   <Target Name="CheckUnity" BeforeTargets="ResolveAssemblyReferences;CoreCompile">
     <Error Condition="!Exists('$(UnityManagedDir)')" Text="Unity not found at $(UnityEditorDir). Set UnityEditorDir in Directory.Build.props." />

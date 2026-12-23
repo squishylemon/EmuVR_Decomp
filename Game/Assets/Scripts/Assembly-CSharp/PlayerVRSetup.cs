@@ -2,8 +2,8 @@ using System.Collections;
 using System.Diagnostics;
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.SpatialTracking;
 using UnityEngine.XR;
-using Valve.VR;
 
 public class PlayerVRSetup : MonoBehaviour
 {
@@ -85,18 +85,8 @@ public class PlayerVRSetup : MonoBehaviour
 		{
 			if (_vrMode == VRSDK.Null)
 			{
-				if (XRSettings.loadedDeviceName == "Oculus")
-				{
-					_vrMode = VRSDK.Oculus;
-				}
-				else if (XRSettings.loadedDeviceName == "OpenVR")
-				{
-					_vrMode = VRSDK.OpenVR;
-				}
-				else
-				{
-					_vrMode = VRSDK.None;
-				}
+				// OpenXR drives the OpenVR rig for every headset; see OpenXRDevice.
+				_vrMode = (OpenXRDevice.IsActive ? VRSDK.OpenVR : VRSDK.None);
 			}
 			return _vrMode;
 		}
@@ -367,6 +357,8 @@ public class PlayerVRSetup : MonoBehaviour
 			CommandBuffer commandBuffer = new CommandBuffer();
 			commandBuffer.ClearRenderTarget(false, true, Color.black);
 			PlayerCamera.AddCommandBuffer(CameraEvent.BeforeGBuffer, commandBuffer);
+			// Unity 6 no longer moves the camera with the headset by itself.
+			PlayerCamera.gameObject.AddComponent<TrackedPoseDriver>().SetPoseSource(TrackedPoseDriver.DeviceType.GenericXRDevice, TrackedPoseDriver.TrackedPose.Center);
 			XRSettings.gameViewRenderMode = GameViewRenderMode.RightEye;
 		}
 		else
@@ -383,10 +375,6 @@ public class PlayerVRSetup : MonoBehaviour
 					break;
 				}
 			}
-		}
-		else if (VRMode == VRSDK.OpenVR)
-		{
-			openVRHasFocus = !OpenVR.Overlay.IsDashboardVisible();
 		}
 		Transform transform2 = headGroup.Find("HeadShadow");
 		if (!VREnabled)
@@ -447,9 +435,9 @@ public class PlayerVRSetup : MonoBehaviour
 	private void Start()
 	{
 		int num = 60;
-		if (VREnabled && XRDevice.refreshRate > 45f)
+		if (VREnabled)
 		{
-			num = Mathf.RoundToInt(XRDevice.refreshRate);
+			num = Mathf.RoundToInt(OpenXRDevice.RefreshRate);
 		}
 		if (VRMode == VRSDK.Oculus)
 		{

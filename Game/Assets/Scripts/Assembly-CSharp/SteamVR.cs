@@ -27,10 +27,8 @@ public class SteamVR : IDisposable
 	{
 		get
 		{
-			if (!XRSettings.enabled)
-			{
-				enabled = false;
-			}
+			// VR runs through OpenXRDevice; connecting to OpenVR as well would start a second VR session.
+			enabled = false;
 			return _enabled;
 		}
 		set

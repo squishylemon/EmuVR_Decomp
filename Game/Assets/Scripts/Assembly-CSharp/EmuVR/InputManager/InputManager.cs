@@ -361,7 +361,7 @@ namespace EmuVR.InputManager
 				}
 				return true;
 			case Button.ToggleMenu:
-				if (!getKeyMethod(KeyCode.Tab) && !getXInputButtonMethod(XInput.Button.Start) && !getOVRButtonMethod(OVRInput.RawButton.Start, OVRInput.Controller.LTouch) && (!getSteamTouchInputButtonMethod(SteamVRInput.TouchButton.Y) || GetButton(Button.HandPointerLeft)))
+				if (!getKeyMethod(KeyCode.Tab) && !getXInputButtonMethod(XInput.Button.Start) && !getOVRButtonMethod(OVRInput.RawButton.Start, OVRInput.Controller.LTouch) && !getSteamTouchInputButtonMethod(SteamVRInput.TouchButton.LStart) && (!getSteamTouchInputButtonMethod(SteamVRInput.TouchButton.Y) || GetButton(Button.HandPointerLeft)))
 				{
 					if ((getSteamVRInputButtonMethod(SteamVRInput.Button.LMenu) || getSteamVRInputButtonMethod(SteamVRInput.Button.RMenu)) && !GetButton(Button.HandPointerLeft))
 					{

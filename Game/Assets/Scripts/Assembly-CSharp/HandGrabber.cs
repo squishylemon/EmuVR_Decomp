@@ -226,17 +226,11 @@ public class HandGrabber : MonoBehaviour
 		}
 		else if (PlayerVRSetup.VRMode == PlayerVRSetup.VRSDK.OpenVR)
 		{
-			SteamVR instance = SteamVR.instance;
-			if (instance != null)
+			SteamVR_Controller.Device controller = SteamVRInput.GetController(handType);
+			if (controller.hasTracking)
 			{
-				TrackedDevicePose_t pOutputPose = default(TrackedDevicePose_t);
-				TrackedDevicePose_t pOutputGamePose = default(TrackedDevicePose_t);
-				if (instance.compositor.GetLastPoseForTrackedDeviceIndex(SteamVRInput.GetController(handType).index, ref pOutputPose, ref pOutputGamePose) == EVRCompositorError.None)
-				{
-					SteamVR_Utils.RigidTransform rigidTransform = new SteamVR_Utils.RigidTransform(pOutputGamePose.mDeviceToAbsoluteTracking);
-					vector = rigidTransform.pos;
-					quaternion = rigidTransform.rot;
-				}
+				vector = controller.transform.pos;
+				quaternion = controller.transform.rot;
 			}
 		}
 		if ((bool)grabbedObject && grabbedObject.GrabbedRigidbody.useGravity)

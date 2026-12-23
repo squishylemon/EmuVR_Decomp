@@ -2,8 +2,8 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1045 &1
 EditorBuildSettings:
-  serializedVersion: 2
   m_ObjectHideFlags: 0
+  serializedVersion: 2
   m_Scenes:
   - enabled: 1
     path: Assets/_Scenes/Main.unity
@@ -14,4 +14,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/UI/Scenes/UI.unity
     guid: 73ad592dd2d95da4cb3e6b740628b56b
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a56da162b98bae5499bdcd629f4b57d4, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 93b8d482accaab241b9150972ba0123d, type: 2}

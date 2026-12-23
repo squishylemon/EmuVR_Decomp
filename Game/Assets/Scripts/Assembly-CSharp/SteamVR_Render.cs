@@ -1,6 +1,5 @@
 using System.Collections;
 using System.IO;
-using System.Runtime.InteropServices;
 using System.Text;
 using UnityEngine;
 using Valve.VR;
@@ -174,15 +173,6 @@ public class SteamVR_Render : MonoBehaviour
 			{
 				continue;
 			}
-			CVRCompositor compositor = OpenVR.Compositor;
-			if (compositor != null)
-			{
-				if (!compositor.CanRenderScene())
-				{
-					continue;
-				}
-				compositor.SetTrackingSpace(trackingSpace);
-			}
 			SteamVR_Overlay steamVR_Overlay = SteamVR_Overlay.instance;
 			if (steamVR_Overlay != null)
 			{
@@ -279,13 +269,10 @@ public class SteamVR_Render : MonoBehaviour
 		SteamVR_Events.System(EVREventType.VREvent_Quit).Listen(OnQuit);
 		SteamVR_Events.System(EVREventType.VREvent_RequestScreenshot).Listen(OnRequestScreenshot);
 		Application.onBeforeRender += OnBeforeRender;
-		if (SteamVR.instance == null)
+		if (!OpenXRDevice.IsActive)
 		{
 			base.enabled = false;
-			return;
 		}
-		EVRScreenshotType[] pSupportedTypes = new EVRScreenshotType[1] { EVRScreenshotType.StereoPanorama };
-		OpenVR.Screenshots.HookScreenshot(pSupportedTypes);
 	}
 
 	private void OnDisable()
@@ -311,10 +298,12 @@ public class SteamVR_Render : MonoBehaviour
 
 	public void UpdatePoses()
 	{
-		CVRCompositor compositor = OpenVR.Compositor;
-		if (compositor != null)
+		if (OpenXRDevice.IsActive)
 		{
-			compositor.GetLastPoses(poses, gamePoses);
+			for (int i = OpenXRDevice.HMD_INDEX; i <= OpenXRDevice.RIGHT_INDEX; i++)
+			{
+				poses[i] = OpenXRDevice.GetPose(i);
+			}
 			SteamVR_Events.NewPoses.Send(poses);
 			SteamVR_Events.NewPosesApplied.Send();
 		}
@@ -328,59 +317,13 @@ public class SteamVR_Render : MonoBehaviour
 	private void Update()
 	{
 		SteamVR_Controller.Update();
-		CVRSystem system = OpenVR.System;
-		if (system != null)
-		{
-			VREvent_t pEvent = default(VREvent_t);
-			uint uncbVREvent = (uint)Marshal.SizeOf(typeof(VREvent_t));
-			for (int i = 0; i < 64; i++)
-			{
-				if (!system.PollNextEvent(ref pEvent, uncbVREvent))
-				{
-					break;
-				}
-				switch ((EVREventType)pEvent.eventType)
-				{
-				case EVREventType.VREvent_InputFocusCaptured:
-					if (pEvent.data.process.oldPid == 0)
-					{
-						SteamVR_Events.InputFocus.Send(false);
-					}
-					break;
-				case EVREventType.VREvent_InputFocusReleased:
-					if (pEvent.data.process.pid == 0)
-					{
-						SteamVR_Events.InputFocus.Send(true);
-					}
-					break;
-				case EVREventType.VREvent_ShowRenderModels:
-					SteamVR_Events.HideRenderModels.Send(false);
-					break;
-				case EVREventType.VREvent_HideRenderModels:
-					SteamVR_Events.HideRenderModels.Send(true);
-					break;
-				default:
-					SteamVR_Events.System((EVREventType)pEvent.eventType).Send(pEvent);
-					break;
-				}
-			}
-		}
 		Application.targetFrameRate = -1;
 		Application.runInBackground = true;
 		QualitySettings.maxQueuedFrames = -1;
 		QualitySettings.vSyncCount = 0;
 		if (lockPhysicsUpdateRateToRenderFrequency && Time.timeScale > 0f)
 		{
-			SteamVR steamVR = SteamVR.instance;
-			if (steamVR != null)
-			{
-				Compositor_FrameTiming pTiming = new Compositor_FrameTiming
-				{
-					m_nSize = (uint)Marshal.SizeOf(typeof(Compositor_FrameTiming))
-				};
-				steamVR.compositor.GetFrameTiming(ref pTiming, 0u);
-				Time.fixedDeltaTime = Time.timeScale / steamVR.hmd_DisplayFrequency;
-			}
+			Time.fixedDeltaTime = Time.timeScale / OpenXRDevice.RefreshRate;
 		}
 	}
 }

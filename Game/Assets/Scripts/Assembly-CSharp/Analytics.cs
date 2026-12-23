@@ -82,8 +82,8 @@ public class Analytics
 		}
 		else if (PlayerVRSetup.VRMode == PlayerVRSetup.VRSDK.OpenVR)
 		{
-			text = "SteamVR";
-			text2 = SteamVR.instance.hmd_ModelNumber;
+			text = "OpenXR";
+			text2 = OpenXRDevice.HeadsetName;
 		}
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.Add("version", GameManager.EMUVR_VERSION.Split('a')[0]);

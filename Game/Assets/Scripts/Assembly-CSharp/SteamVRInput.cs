@@ -44,6 +44,7 @@ public class SteamVRInput : MonoBehaviour
 		LGrip = 66,
 		B = 1001,
 		A = 1007,
+		LStart = 10,
 		RThumbstick = 1032,
 		RTrigger = 1033,
 		RGrip = 1066,
@@ -152,8 +153,7 @@ public class SteamVRInput : MonoBehaviour
 			if (!TouchModeChecked)
 			{
 				TouchModeChecked = true;
-				uint trackedDeviceIndexForControllerRole = OpenVR.System.GetTrackedDeviceIndexForControllerRole((ETrackedControllerRole)(handTypeId + 1));
-				string stringProperty = SteamVR.instance.GetStringProperty(ETrackedDeviceProperty.Prop_ControllerType_String, trackedDeviceIndexForControllerRole);
+				string stringProperty = OpenXRDevice.GetControllerType(deviceIndex);
 				TouchMode = !Settings.DisableSteamVRTouch && (!stringProperty.Contains("vive") || stringProperty == "vive_cosmos_controller");
 				IsViveController = !TouchMode;
 				HandGrabber.OffsetHands(stringProperty);

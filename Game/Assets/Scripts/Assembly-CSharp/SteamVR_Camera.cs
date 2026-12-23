@@ -94,7 +94,7 @@ public class SteamVR_Camera : MonoBehaviour
 
 	private void OnEnable()
 	{
-		if (SteamVR.instance == null)
+		if (!OpenXRDevice.IsActive)
 		{
 			if (head != null)
 			{

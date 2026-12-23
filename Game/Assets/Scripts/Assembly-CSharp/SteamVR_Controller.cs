@@ -1,4 +1,3 @@
-using System.Runtime.InteropServices;
 using UnityEngine;
 using Valve.VR;
 
@@ -158,12 +157,10 @@ public class SteamVR_Controller
 			{
 				prevFrameCount = Time.frameCount;
 				prevState = state;
-				CVRSystem system = OpenVR.System;
-				if (system != null)
-				{
-					valid = system.GetControllerStateWithPose(SteamVR_Render.instance.trackingSpace, index, ref state, (uint)Marshal.SizeOf(typeof(VRControllerState_t)), ref pose);
-					UpdateHairTrigger();
-				}
+				state = OpenXRDevice.GetState((int)index);
+				pose = OpenXRDevice.GetPose((int)index);
+				valid = pose.bDeviceIsConnected;
+				UpdateHairTrigger();
 			}
 		}
 
@@ -271,12 +268,8 @@ public class SteamVR_Controller
 
 		public void TriggerHapticPulse(ushort durationMicroSec = 500, EVRButtonId buttonId = EVRButtonId.k_EButton_Axis0)
 		{
-			CVRSystem system = OpenVR.System;
-			if (system != null)
-			{
-				uint unAxisId = (uint)(buttonId - 32);
-				system.TriggerHapticPulse(index, unAxisId, (char)durationMicroSec);
-			}
+			// OpenVR pulses last one frame and get stronger with their length, up to 3999 microseconds.
+			OpenXRDevice.Vibrate((int)index, (float)(int)durationMicroSec / 3999f, 0.02f);
 		}
 
 		private void UpdateHairTrigger()
